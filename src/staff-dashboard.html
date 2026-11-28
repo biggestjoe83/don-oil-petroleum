@@ -269,15 +269,17 @@
                     </div>
 
                     <div class=" py-16 px-6 sm:px-10">
+                        <form>
 
-                        <label class="block font-bold text-sm mt-5">Work email *</label>
-                        <input placeholder="name@donoil.com"
+                            <label class="block font-bold text-sm mt-5">Work email *</label>
+                            <input required placeholder="name@donoil.com"
                             class="focus:outline-none focus:border focus:border-[#800020] w-full border border-slate-300 p-2  rounded-2xl mt-3">
-
-                        <button id="reset-pass"
+                            
+                            <button id="reset-pass"
                             class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a] hover:bg-[#a8002a]">
                             <span id="reset-text" class="font-bold text-white">Reset Password</span>
                         </button>
+                    </form>
 
                     </div>
 
@@ -313,22 +315,24 @@
                         </p>
                         <p class="font-light text-[#737582] text-center">Incorrect Email?<button id="edit-email"
                                 class="text-[#800020] font-semibold cursor-pointer">click Here..</button></p>
+                            <form>
 
-                        <div class="flex items-center justify-center gap-2 font-bold mt-3">
-                            <input maxlength="1"
-                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input
+                                <div class="flex items-center justify-center gap-2 font-bold mt-3">
+                                    <input required maxlength="1"
+                                    class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input required
+                                    maxlength="1"
+                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input required
                                 maxlength="1"
-                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input
-                                maxlength="1"
-                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input
+                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input required
                                 maxlength="1"
                                 class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">
-                        </div>
+                            </div>
 
-                        <button id="new-password"
+                            <button id="new-password"
                             class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a] hover:bg-[#a8002a]">
                             <span id="new-pass-text" class="font-bold text-white">verify</span>
                         </button>
+                    </form>
 
                     </div>
 
@@ -354,26 +358,29 @@
 
                     </div>
 
+                    <form>
                     <div class=" py-16 px-6 sm:px-10">
 
                         <div class="gap-9 items-center mt-5">
-                            <div>
-                                <label class="block font-bold text-sm">Create password *</label>
-                                <input placeholder="At least 8 characters"
-                                    class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
-                            </div>
 
-                            <div>
-                                <label class="block font-bold text-sm mt-3">Comfirm password *</label>
-                                <input placeholder="Re-enter password"
+                                <div>
+                                    <label class="block font-bold text-sm">Create password *</label>
+                                    <input placeholder="At least 8 characters"
                                     class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                                </div>
+                                
+                                <div>
+                                    <label class="block font-bold text-sm mt-3">Comfirm password *</label>
+                                <input placeholder="Re-enter password"
+                                class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
                             </div>
                         </div>
-
+                        
                         <button id="create-password"
-                            class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer">
-                            <span id="create-pass-text" class="font-bold text-white">Create New Password</span>
-                        </button>
+                        class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer">
+                        <span id="create-pass-text" class="font-bold text-white">Create New Password</span>
+                    </button>
+                </form>
 
                     </div>
 
