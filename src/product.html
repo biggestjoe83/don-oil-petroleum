@@ -1,0 +1,411 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image" href="../src/Images/don oil logo.png" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <title>Product Don Oil - Petroleum, Energy & Electric Vehicle Solutions</title>
+</head>
+
+<body class="font-[Inter]">
+    <section id="navbar"
+        class="sticky top-0 z-50 bg-[#800020] px-4 max-2xl:max-h-screen max-2xl:overflow-y-auto transition-all duration-300">
+        <header class="mx-auto max-w-400 text-[#ffffff]">
+            <div class="pt-5 pb-5 items-center">
+                <nav class="flex flex-wrap 2xl:flex-nowrap justify-between items-center gap-2">
+                    <div class="text-[#ffffff] flex gap-3">
+                        <img class="w-11 h-13" src="../src/Images/Designer (1).png" />
+                        <div>
+                            <h1 class="font-bold text-3xl font-[Manrope]">DON OIL</h1>
+                            <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                        </div>
+                    </div>
+
+                    <!-- hamburger button (only shows on small screens) -->
+                    <button id="menu-btn" class="2xl:hidden text-4xl cursor-pointer">
+                        <i class="bi bi-list"></i>
+                    </button>
+
+                    <!-- menu: hidden on small screens until the button is clicked -->
+                    <div id="menu" class="hidden 2xl:contents w-full">
+                        <div class="items-center">
+                            <ul class="flex flex-col 2xl:flex-row gap-3 2xl:gap-5 justify-between 2xl:items-center font-medium pt-4 2xl:pt-0">
+                                <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                                <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                                <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                                <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                                <li>
+                                    <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                                </li>
+                                <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                                <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-4 2xl:mt-0">
+                            <i class="">Staffs Only...</i>
+                            <div class="flex flex-col 2xl:flex-row justify-between items-center gap-5 mt-2">
+                                <a class="w-full lg:w-auto text-center bg-[#f5f5f5] py-2 px-5 rounded-xl font-bold text-[#a00020] hover:bg-[#a00020] hover:text-[#f5f5f5]"
+                                    href="../src/staff-dashboard.html" target="_blank">Login</a>
+                                <a class="w-full lg:w-auto text-center bg-[#a00020] py-2 border px-4 rounded-xl font-bold text-[#f5f5f5] hover:bg-[#f5f5f5] hover:text-[#a00020]"
+                                    href="../src/staff-dashboard.html" target="_blank">Sign Up</a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+    </section>
+
+        <!-- hero section -->
+
+    <section>
+        <div class="relative">
+            <div
+                class="bg-[url('../src/Images/product6.jpg')] inset-0 absolute bg-no-repeat bg-cover bg-center h-full lg:h-60 -z-10">
+            </div>
+            <div class="bg-[#800200]/40 bg-linear-to-r from-[hsl(344,85%,3%)]/99 to-90% inset-0 absolute h-full lg:h-60 -z-10">
+            </div>
+
+            <div class="mx-auto w-full xl:w-300 px-4 xl:px-0 pt-12 lg:pt-20 pb-5">
+                <div class="flex gap-5 text-[#f8f8f8]/60 font-light pl-3 text-[10px] pb-5">
+                    <span>Home</span>
+                    <span>></span>
+                    <span>Our Product</span>
+                </div>
+                <h2 class="text-4xl lg:text-6xl font-bold text-white">
+                    OUR <span class="text-[#800020]">PRODUCT</span>
+                </h2>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Products -->
+    <section class="px-4">
+        <div class="mx-auto max-w-400 pt-20 lg:pt-30 pb-10">
+            <div class="flex flex-col lg:flex-row justify-between gap-10 lg:gap-20 pb-10">
+                <div class="lg:flex-1">
+                    <h2 class="text-[#800020] font-bold text-3xl">OUR PRODUCTS</h2>
+                    <P class="font-bold mb-3">Quality Products. Reliable Performance.</P>
+                    <P class="text-base lg:text-xl text-justify leading-7 mb-3">
+
+                        At DON OIL, we understand that product quality plays an important role in vehicle performance,
+                        industrial productivity and everyday operations.</P>
+                    <P class="text-base lg:text-xl text-justify leading-7">
+                        Our comprehensive range of petroleum products is carefully selected to serve the diverse needs of individuals, businesses, transportation operators, commercial enterprises, and industrial customers across various sectors. Whether you require fuel for personal use, commercial transportation, power generation, manufacturing operations, or large-scale industrial activities, DON OIL provides dependable solutions designed to keep your operations running efficiently. With a strong focus on quality assurance, customer satisfaction, and consistent product availability, we ensure that every product delivered meets the energy demands of our customers while supporting performance, productivity, and long-term value. Our commitment to excellence has made us a trusted partner for customers seeking reliable petroleum products and exceptional service.
+                    </P>
+                </div>
+
+                <div class="lg:flex-1">
+                    <img src="../src/Images/product8.jpg" class="rounded-3xl w-full lg:w-150 shadow-2xl" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Petroleum Products -->
+
+    <section class="bg-[#f7f7f7] px-4">
+        <div class="mx-auto max-w-400 pt-12 lg:pt-20 pb-10">
+            <div>
+                <h2 class="text-center mb-5 text-[#800020]/80 font-bold text-2xl ">OUR PETROLEUM PRODUCTS</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-full 2xl:w-350 gap-8">
+
+                    <!-- grid 1 -->
+                    <div class="bg-white p-6 lg:p-10 rounded-2xl shadow-2xl border-t-6 border-[#800020]">
+                        <h2 class="font-bold text-xl">Premium Motor Spirit (PMS)</h2>
+
+                        <p class="pb-3"><strong>Product Category: Petrol</strong></p>
+
+
+
+                        <p class="font-medium text-justify">Petrol designed for petrol-powered vehicles and compatible
+                            engines, providing the fuel required for everyday transportation.</p>
+
+                        <ul class="list-disc pl-5 pt-3 text-justify">
+                            <li>Supports everyday vehicle operations.</li>
+                            <li>Suitable for compatible petrol engines.</li>
+                            <li>Serves personal and commercial transportation needs.</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- grid 2 -->
+                    <div class="bg-white p-6 lg:p-10 rounded-2xl shadow-2xl border-t-6 border-[#800020]">
+                        <h2 class="font-bold text-xl">Automotive Gas Oil (AGO)</h2>
+
+                        <p class="pb-3"><strong>Product Category: Diesel</strong></p>
+
+                        <p class="font-medium text-justify">Diesel fuel designed for diesel-powered vehicles,
+                            generators, heavy-duty
+                            equipment and industrial applications.</p>
+
+                        <ul class="list-disc pl-5 pt-3 text-justify">
+                            <li>Suitable for diesel-powered engines.</li>
+                            <li>Supports commercial transportation.</li>
+                            <li>Used in compatible generators and industrial equipment.</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- grid 3 -->
+                    <div class="bg-white p-6 lg:p-10 rounded-2xl shadow-2xl border-t-6 border-[#800020]">
+                        <h2 class="font-bold text-xl">Dual Purpose Kerosene (DPK)</h2>
+
+                        <p class="pb-3"><strong>Product Category: Kerosene</strong></p>
+
+                        <p class="font-medium text-justify">Kerosene supplied for compatible domestic and commercial
+                            applications.</p>
+
+                        <ul class="list-disc pl-5 pt-3 text-justify">
+                            <li>Suitable for compatible kerosene appliances.</li>
+                            <li>Supports selected domestic energy needs.</li>
+                            <li>Available for relevant commercial applications.</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- this is only used for grid only when there is a text in between the grid, so one dont avoid creating extra div just to put the next line of grids -->
+                    <h2 class="col-span-full text-2xl font-bold text-[#800020]">LUBRICANTS & SPECIALISED PRODUCTS</h2>
+
+                    <!-- grid 4 -->
+                    <div class="bg-white p-6 lg:p-10 rounded-2xl shadow-2xl border-t-6 border-[#800020]">
+                        <h2 class="font-bold text-xl pb-3">Automotive Lubricants</h2>
+
+                        <p class="font-medium text-justify">Lubricating products designed to minimise friction, support
+                            engine protection
+                            and maintain vehicle performance.</p>
+
+                        <ul class="list-disc pl-5 pt-3 text-justify">
+                            <li>Helps reduce friction between moving engine components.</li>
+                            <li>Supports engine cleanliness and protection.</li>
+                            <li>Available for different vehicle requirements.</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- grid 5 -->
+                    <div class="bg-white p-6 lg:p-10 rounded-2xl shadow-2xl border-t-6 border-[#800020]">
+                        <h2 class="font-bold text-xl pb-3">Industrial Lubricants</h2>
+
+                        <p class="font-medium text-justify">Lubrication solutions designed to support machinery,
+                            industrial equipment and
+                            demanding operational environments.</p>
+
+                        <ul class="list-disc pl-5 pt-3 text-justify">
+                            <li>Supports machinery lubrication.</li>
+                            <li>Helps minimise wear between moving components.</li>
+                            <li>Suitable for selected industrial applications.</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- grid 6 -->
+                    <div class="bg-white p-6 lg:p-10 rounded-2xl shadow-2xl border-t-6 border-[#800020]">
+                        <h2 class="font-bold text-xl pb-3">Greases & Industrial Fluids</h2>
+
+                        <p class="font-medium text-justify">Specialised lubrication products designed for components and
+                            equipment that
+                            require consistent lubrication under different operating conditions.</p>
+
+                        <ul class="list-disc pl-5 pt-3 text-justify">
+                            <li>Supports mechanical component protection.</li>
+                            <li>Suitable for selected industrial machinery.</li>
+                            <li>Helps maintain equipment operating efficiency.</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Quality and Handling -->
+
+    <section class="px-4">
+        <div class="mx-auto max-w-400 flex flex-col lg:flex-row gap-10 lg:gap-30 pt-12 lg:pt-20 pb-10">
+
+            <div class="lg:flex-1 justify-between">
+                <!-- flex 1 -->
+                <div class="">
+
+                    <h2 class="text-2xl font-bold text-[#800020] pb-3 ">PRODUCT QUALITY & HANDLING</h2>
+                    
+                    <p class="pb-3 font-medium">At DON OIL, we recognise that quality does not end with product selection. Proper storage, handling and distribution are also important in maintaining product integrity.</p>
+                    
+                    <p class="pb-3 font-medium">We aim to maintain responsible product handling practices and ensure that our products meet applicable industry and safety requirements.</p>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl font-bold text-[#800020] pb-3 ">PRODUCTS FOR DIFFERENT NEEDS</h2>
+                        <p class="pb-3 font-medium">Our products serve a variety of customers and applications:</p>
+                    <ul class="list-disc pl-5 pb-3">
+                        <li><strong>Individuals:</strong> Fuel and automotive products for everyday use.</li>
+                        <li><strong>Transport Operators:</strong> Petroleum products for commercial vehicles and fleets.</li>
+                        <li><strong>Businesses:</strong> Energy products that support daily business operations.</li>
+                        <li><strong>Industrial Customers:</strong> Fuel and lubrication products for machinery and equipment.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl font-bold text-[#800020] pb-3 ">
+                        WHY CHOOSE DON OIL PRODUCTS?
+                    </h2>
+
+                    <ul class="list-disc pl-5 pb-3">
+                        <li>Product range for different energy requirements.</li>
+                        <li>Focus on quality and responsible handling.</li>
+                        <li>Solutions for individuals and commercial customers.</li>
+                        <li>Commitment to reliable service.</li>
+                        <li>Customer-focused product support.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl font-bold text-[#800020] pb-3 ">NEED A PRODUCT?</h2>
+                    <p class="pb-3 font-medium">Whether you require petrol, diesel, kerosene or specialised lubricants, DON OIL is committed to helping you find products suited to your needs.</p>
+                    <p class="pb-3 font-medium">Get in touch with our team to make an enquiry.</p>
+
+                    <div >
+                        <button class="pt-10 pb-5 transition-transform duration-300 ease-in-out hover:-translate-y-2">
+
+                            <a href="../src/contact-us.html"
+                            class=" border border-[#800020]/20 font-bold text-base lg:text-xl text-[#800020] bg-[#f5f5f5] py-4 lg:py-5 px-5 shadow-xl shadow-[#800020]/30 rounded-2xl hover:bg-[#800020] hover:text-[#f5f5f5]">Contact
+                            Our Team</a>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- flex 2 -->
+            </div>
+
+                <div class="lg:flex-1">
+                    <img src="../src/Images/product5.jpg" class="rounded-3xl shadow-2xl"/>
+                </div>
+        </div>
+    </section>
+
+
+    <!-- footer -->
+    <footer class="bg-[#800020] px-4 h-auto lg:h-150 pb-10 lg:pb-0">
+        <section class="mx-auto max-w-400 text-white pt-12 lg:pt-20">
+            <div class="flex flex-col lg:flex-row justify-center-safe gap-10 xl:gap-20 2xl:gap-50">
+                <div class="">
+                    <h1 class="font-bold text-4xl lg:text-5xl font-[Manrope]">DON OIL</h1>
+                    <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                </div>
+
+                <div class="leading-9 w-full lg:w-100">
+                    <p>Committed to meeting the needs of all stakeholders in Nigeria's down-stream oil & gas Sector -
+                        providing quality, safety, and dignity.</p>
+                    <div>
+                        <i class="bi bi-telephone-fill"></i>
+                        +23484982525
+                    </div>
+
+                    <div>
+                        <i class="bi bi-envelope-fill"></i>
+                        info@donoil.com
+                    </div>
+
+                    <div>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        1 & 90 Yard Road, Ikeja, Lagos, Nigeria.
+                    </div>
+
+                    <div class="flex gap-5 items-center text-center mt-5">
+                        <a href=""><i
+                                class="bi bi-twitter-x  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-facebook  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-instagram  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-youtube  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+
+                    </div>
+                </div>
+
+                <div class="items-center leading-8 ">
+                <h3 class="text-2xl font-bold">QUICK LINKS:</h3>
+                        <ul class="gap-5 justify-between items-center font-medium">
+                            <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                            <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                            <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                            <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                            <li>
+                                <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                            </li>
+                            <li>
+                                <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                            </li>
+                            <li>
+                                <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                            </li>
+                            <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                            <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                        </ul>
+                    </div>
+
+            </div>
+
+            <div class="border-t-2 mt-10 lg:mt-20 border-gray-950 "></div>
+            <div class="flex flex-col lg:flex-row gap-2 lg:gap-0 justify-between mt-3 text-base lg:text-xl ">
+                <p> © 2026 DON OIL. All Rights Reserved.</p>
+                <div class="flex justify-between gap-5">
+                    <a href="" class="hover:text-[#cf9c9c]">Privacy Policy</a>
+                    <a href="" class="hover:text-[#cf9c9c]">Terms & Conditions</a>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector("#menu-btn");
+        const menu = document.querySelector("#menu");
+
+        function toggleMenu() {
+            menu.classList.toggle("hidden");
+        }
+
+        menuBtn.addEventListener("click", toggleMenu);
+
+        const navbar = document.querySelector("#navbar");
+
+        function changeNavbar() {
+            if (window.scrollY > 20) {
+                navbar.classList.remove("bg-[#800020]");
+                navbar.classList.add("bg-[#800020]/80", "backdrop-blur-md", "shadow-lg");
+            } else {
+                navbar.classList.add("bg-[#800020]");
+                navbar.classList.remove("bg-[#800020]/80", "backdrop-blur-md", "shadow-lg");
+            }
+        }
+
+        window.addEventListener("scroll", changeNavbar);
+        changeNavbar();
+    </script>
+</body>
+
+</html>

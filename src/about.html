@@ -1,0 +1,426 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image" href="../src/Images/don oil logo.png" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <title>About Don Oil - Petroleum, Energy & Electric Vehicle Solutions</title>
+</head>
+
+<body class="font-[Inter]">
+    <section id="navbar" class="sticky top-0 z-50 bg-[#800020] px-4 max-2xl:max-h-screen max-2xl:overflow-y-auto transition-all duration-300">
+        <header class="mx-auto max-w-400 text-[#ffffff]">
+            <div class="pt-5 pb-5 items-center">
+                <nav class="flex flex-wrap 2xl:flex-nowrap justify-between items-center gap-2">
+                    <div class="text-[#ffffff] flex gap-3">
+                        <img class="w-11 h-13" src="../src/Images/Designer (1).png" />
+                        <div>
+                            <h1 class="font-bold text-3xl font-[Manrope]">DON OIL</h1>
+                            <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                        </div>
+                    </div>
+
+                    <!-- hamburger button (only shows on small screens) -->
+                    <button id="menu-btn" class="2xl:hidden text-4xl cursor-pointer">
+                        <i class="bi bi-list"></i>
+                    </button>
+
+                    <!-- menu: hidden on small screens until the button is clicked -->
+                    <div id="menu" class="hidden 2xl:contents w-full">
+                        <div class="items-center">
+                            <ul class="flex flex-col 2xl:flex-row gap-3 2xl:gap-5 justify-between 2xl:items-center font-medium pt-4 2xl:pt-0">
+                                <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                                <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                                <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                                <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                                <li>
+                                    <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                                </li>
+                                <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                                <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-4 2xl:mt-0">
+                            <i class="">Staffs Only...</i>
+                            <div class="flex flex-col 2xl:flex-row justify-between items-center gap-5 mt-2">
+                                <a class="w-full lg:w-auto text-center bg-[#f5f5f5] py-2 px-5 rounded-xl font-bold text-[#a00020] hover:bg-[#a00020] hover:text-[#f5f5f5]"
+                                    href="../src/staff-dashboard.html" target="_blank">Login</a>
+                                <a class="w-full lg:w-auto text-center bg-[#a00020] py-2 border px-4 rounded-xl font-bold text-[#f5f5f5] hover:bg-[#f5f5f5] hover:text-[#a00020]"
+                                    href="../src/staff-dashboard.html" target="_blank">Sign Up</a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+    </section>
+
+    <!-- hero section -->
+
+    <section>
+        <div class="relative">
+            <div
+                class="bg-[url('../src/Images/about1.jpg')] inset-0 absolute bg-no-repeat bg-cover bg-center h-full lg:h-70 -z-10">
+            </div>
+            <div class="bg-[#800200]/40 bg-linear-to-r from-[hsl(344,85%,3%)]/99 to-90% inset-0 absolute h-full lg:h-70 -z-10">
+            </div>
+
+            <div class="mx-auto w-full xl:w-300 px-4 xl:px-0 pt-12 lg:pt-20 pb-5">
+                <div class="flex gap-5 text-[#f8f8f8]/60 font-light pl-3 text-[10px] pb-5">
+                    <span>Home</span>
+                    <span>></span>
+                    <span>About Us</span>
+                </div>
+                <h2 class="text-4xl lg:text-6xl font-bold text-white">
+                    ABOUT <span class="text-[#800020]">DON OIL</span>
+                </h2>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Us -->
+    <section class="bg-gray-200 pt-12 lg:pt-20 px-4">
+        <div class="mx-auto max-w-400 flex flex-col lg:flex-row gap-10 lg:gap-30">
+            <div class="lg:flex-1">
+                
+                <h1 class="text-2xl lg:text-4xl mt-5 font-bold w-full lg:w-150 mb-3 uppercase">Nigeria's Most Trusted
+                    <span class="text-[#800020]">Energy Company</span>
+                </h1>
+                <article class="text-justify font-medium leading-7">
+                    DON OIL is a forward-thinking energy company established with a commitment to delivering reliable
+                    petroleum products and modern energy solutions.
+                </article>
+                <article class="text-justify font-medium leading-7 mt-3">
+                    Our operations are centred around petroleum product supply, distribution, retail services and
+                    emerging electric vehicle infrastructure.
+                </article>
+
+                <article class="text-justify font-medium leading-7 mt-3">
+                    We understand the importance of dependable energy in today's economy. This drives our commitment to
+                    maintaining high operational standards, building lasting customer relationships and continuously
+                    improving the services we provide.
+                </article>
+
+                <div
+                    class="mt-3 border-l-5 border-l-[#800020] bg-[#f5f5f5] rounded-xl py-5 px-3 shadow-md mb-5 w-full lg:w-120">
+                    <h2 class="text-xl font-medium">Our Mission</h2>
+                    <p class="font-light">To provide dependable, accessible and quality energy solutions through
+                        efficient operations, responsible business practices and customer-focused service delivery.</p>
+                </div>
+
+                <div
+                    class="mt-3 border-l-5 border-l-[#800020] bg-[#f5f5f5] rounded-xl py-5 px-3 shadow-md mb-5 w-full lg:w-120">
+                    <h2 class="text-xl font-medium">Our Vision</h2>
+                    <p class="font-light">To become a trusted and innovative energy company, recognised for excellence
+                        in petroleum distribution and its contribution to the transition towards cleaner mobility.</p>
+                </div>
+
+
+
+            </div>
+
+            <div class="lg:flex-1">
+                <div
+                    class="mt-3 border-l-5 border-l-[#800020] bg-[#f5f5f5] rounded-xl py-5 px-3 shadow-md mb-5 w-full lg:w-200">
+                    <h2 class="text-xl font-medium">Our Core Value</h2>
+                    <ul class="leading-8 lg:leading-10">
+                        <li><strong>Integrity:</strong> We conduct our business with honesty, transparency and
+                            accountability.</li>
+                        <li><strong>Reliability:</strong> We are committed to providing dependable products and
+                            services.</li>
+                        <li><strong>Customer Satisfaction:</strong> Our customers remain at the centre of our decisions
+                            and operations.</li>
+                        <li><strong>Safety:</strong> We prioritise the safety of our employees, customers, facilities
+                            and surrounding communities.</li>
+                        <li><strong>innovation:</strong> We embrace technology and modern energy solutions to improve
+                            how we serve our customers.</li>
+                    </ul>
+
+                </div>
+                <div>
+
+                    <img src="../src/Images/about2.jpg"
+                        class="w-full lg:w-150 h-70 lg:h-100 mt-10 rounded-3xl shadow-3xl mb-5" />
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+        <section class="px-4">
+        <div class="flex flex-col lg:flex-row justify-between gap-10 lg:gap-0 max-w-400 mx-auto pt-12 lg:pt-20 pb-10">
+
+            <div class="lg:flex-1">
+                <h2 class="text-3xl lg:text-4xl text-[#800020] font-medium mb-3">
+                    What We Do
+                </h2>
+
+                <div class="w-full lg:w-180">
+
+                    <article class=" text-justify mb-2">
+                        <Strong>Delivering Energy Across Multiple Sectors</Strong>
+
+                        DON OIL operates with a focus on providing energy solutions that serve different customer needs
+                        and
+                        industries.
+                    </article>
+
+                    <article class=" text-justify mb-2">
+                        <strong>Petroleum Supply and Distribution</strong>
+
+                        We focus on the supply and distribution of essential petroleum products, supporting
+                        transportation,
+                        commercial activities and industrial operations.
+                    </article>
+
+                    <article class=" text-justify mb-2">
+
+                        <strong>Retail Fuel Services</strong>
+
+                        We aim to provide convenient and professional refuelling services through accessible retail fuel
+                        operations.
+                    </article>
+
+                    <article class=" text-justify mb-2">
+
+                        <strong>Bulk Petroleum Supply</strong>
+
+                        We support commercial organisations, industrial operators and businesses with petroleum supply
+                        solutions designed around their operational requirements.
+                    </article>
+
+                    <article class=" text-justify mb-2">
+
+                        <strong>Lubricants and Automotive Products</strong>
+
+                        We provide lubricating products designed to support engine performance, equipment protection and
+                        efficient machinery operation.
+                    </article>
+
+                    <article class=" text-justify mb-2">
+                        <strong>Electric Vehicle Charging Solutions</strong>
+
+                        We are exploring opportunities in electric mobility through modern charging infrastructure and
+                        services designed to support the growing adoption of electric vehicles.
+                    </article>
+                </div>
+            </div>
+
+            <div class="lg:flex-1">
+                <img src="../src/Images/home2.jpg" class="rounded-3xl shadow w-full lg:w-170">
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="bg-[#8a888896] px-4">
+        <div class="flex flex-col lg:flex-row justify-between max-w-400 mx-auto gap-10 pt-12 lg:pt-20 pb-10">
+            <div class="lg:flex-1">
+                <img src="../src/Images/news1.jpg" class="rounded-3xl shadow-2xl">
+            </div>,
+
+            <div class="text-justify lg:flex-1">
+                <article class="mb-3">
+
+                    <strong>Our Commitment to Quality and Safety</strong>
+
+                    At DON OIL, we understand that the quality of our products and the safety of our operations directly
+                    influence customer confidence.
+
+                    We are committed to responsible product handling, appropriate storage practices, operational
+                    discipline and adherence to applicable industry standards and regulatory requirements.
+
+                    We believe that a dependable energy company must be built on more than the products it supplies. It
+                    must also demonstrate responsibility in how those products are handled, delivered and managed.
+
+                    Our commitment to quality and safety remains central to the way we intend to conduct our business.
+                </article>
+
+                <article class="mb-3">
+
+                    <h1><strong>Embracing the Future of Energy</strong></h1>
+
+                    <strong>Traditional Energy. Modern Possibilities.</strong>
+
+                    The energy industry is experiencing significant transformation, driven by technological advancement,
+                    changing transportation needs and growing interest in alternative energy solutions.
+
+                    At DON OIL, we recognise the importance of adapting to these developments.
+
+                    While petroleum products continue to play an important role in transportation and industrial
+                    activities, electric mobility is opening new possibilities for the future.
+
+                    Our interest in electric vehicle charging solutions reflects our commitment to evolving alongside
+                    the industry and exploring opportunities that can improve energy accessibility and transportation
+                    convenience.
+
+                    We believe the future of energy will require flexibility, innovation and the ability to serve
+                    different energy needs.
+
+                    Our goal is to be part of that future.
+                </article>
+
+                <article class="mb-3">
+
+                    <strong>Our People</strong>
+
+                    <h1><strong>The People Behind Our Progress.</strong></h1>
+
+                    We believe that a successful energy company is built by the people who make its operations possible.
+
+                    From station personnel and technical teams to management, logistics and customer service
+                    professionals, every role contributes to the quality of service we aim to deliver.
+
+                    We value teamwork, professionalism, accountability and continuous learning.
+
+                    By encouraging a culture of collaboration and responsibility, we aim to create an environment where
+                    our people can develop their abilities and contribute meaningfully to the organisation's growth.
+
+                </article>
+
+                <article>
+
+                    <h1><strong>Building Lasting Partnerships</strong></h1>
+
+                    At DON OIL, we recognise that meaningful growth is achieved through strong relationships.
+
+                    We value partnerships with customers, suppliers, distributors, commercial organisations and other
+                    stakeholders across the energy value chain.
+
+                    Our approach is built on mutual respect, transparency, reliability and a shared commitment to
+                    achieving lasting results.
+
+                    Whether serving individual customers or supporting large-scale commercial operations, we aim to
+                    establish relationships that create value beyond individual transactions.
+                </article>
+            </div>
+
+
+
+
+        </div>
+    </section>
+
+
+    <!-- footer -->
+    <footer class="bg-[#800020] px-4 h-auto lg:h-150 pb-10 lg:pb-0">
+        <section class="mx-auto max-w-400 text-white pt-12 lg:pt-20">
+            <div class="flex flex-col lg:flex-row justify-center-safe gap-10 xl:gap-20 2xl:gap-50">
+                <div class="">
+                    <h1 class="font-bold text-4xl lg:text-5xl font-[Manrope]">DON OIL</h1>
+                    <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                </div>
+
+                <div class="leading-9 w-full lg:w-100">
+                    <p>Committed to meeting the needs of all stakeholders in Nigeria's down-stream oil & gas Sector -
+                        providing quality, safety, and dignity.</p>
+                    <div>
+                        <i class="bi bi-telephone-fill"></i>
+                        +23484982525
+                    </div>
+
+                    <div>
+                        <i class="bi bi-envelope-fill"></i>
+                        info@donoil.com
+                    </div>
+
+                    <div>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        1 & 90 Yard Road, Ikeja, Lagos, Nigeria.
+                    </div>
+
+                    <div class="flex gap-5 items-center text-center mt-5">
+                        <a href=""><i
+                                class="bi bi-twitter-x  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-facebook  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-instagram  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-youtube  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+
+                    </div>
+                </div>
+
+                <div class="items-center leading-8 ">
+                <h3 class="text-2xl font-bold">QUICK LINKS:</h3>
+                        <ul class="gap-5 justify-between items-center font-medium">
+                            <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                            <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                            <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                            <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                            <li>
+                                <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                            </li>
+                            <li>
+                                <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                            </li>
+                            <li>
+                                <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                            </li>
+                            <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                            <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                        </ul>
+                    </div>
+
+            </div>
+
+            <div class="border-t-2 mt-10 lg:mt-20 border-gray-950 "></div>
+            <div class="flex flex-col lg:flex-row gap-2 lg:gap-0 justify-between mt-3 text-base lg:text-xl ">
+                <p> © 2026 DON OIL. All Rights Reserved.</p>
+                <div class="flex justify-between gap-5">
+                    <a href="" class="hover:text-[#cf9c9c]">Privacy Policy</a>
+                    <a href="" class="hover:text-[#cf9c9c]">Terms & Conditions</a>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector("#menu-btn");
+        const menu = document.querySelector("#menu");
+
+        function toggleMenu() {
+            menu.classList.toggle("hidden");
+        }
+
+        menuBtn.addEventListener("click", toggleMenu);
+
+        const navbar = document.querySelector("#navbar");
+
+        function changeNavbar() {
+            if (window.scrollY > 20) {
+                navbar.classList.remove("bg-[#800020]");
+                navbar.classList.add("bg-[#800020]/80", "backdrop-blur-md", "shadow-lg");
+            } else {
+                navbar.classList.add("bg-[#800020]");
+                navbar.classList.remove("bg-[#800020]/80", "backdrop-blur-md", "shadow-lg");
+            }
+        }
+
+        window.addEventListener("scroll", changeNavbar);
+        changeNavbar();
+    </script>
+</body>
+
+</html>

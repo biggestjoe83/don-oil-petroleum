@@ -1,0 +1,620 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image" href="../src/Images/don oil logo.png" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+
+    <title>
+        Don-Oil Staff Only Dashboard
+    </title>
+</head>
+
+<body class="font-[Inter]">
+
+
+    <!-- staff Dashboard -->
+
+    <section>
+        <div class="flex min-h-screen">
+
+            <div class="hidden lg:block w-1/2 relative">
+                <img src="../src/Images/ev1.jpg" class="w-full h-full object-cover" />
+                <div class="bg-[#800020]/40 inset-0 absolute"></div>
+
+                <div class="absolute inset-0 w-130 flex flex-col justify-center items-center px-10 left-90 -top-80">
+                    <div class="flex flex-col items-center pb-5">
+                        <img src="../src/Images/don oil logo.png" class="w-10 h-14"/>
+                        <h1 class="text-6xl font-extrabold text-[#800020]">DON OIL</h1>
+                    </div>
+                    <p class="text-white text-xl text-center">The future of transportation is evolving, and DON OIL is positioning itself to be part of that transformation.</p>
+                </div>
+
+
+            </div>
+
+            <div class="w-full lg:w-1/2 flex items-center justify-center bg-[#f7f7f7] px-4 py-10 lg:px-0 lg:py-0">
+
+                <!-- dash board -->
+
+                <div id="dashboard" class="w-full sm:w-auto border border-slate-300 rounded-3xl pb-8 shadow-2xl">
+
+                    <div class="bg-[#67001a] rounded-t-3xl px-6 sm:px-10 pt-10 pb-5">
+
+                        <div class="flex items-center gap-3">
+                            <img src="../src/Images/don oil logo.png" class="w-10 h-11 p-1 bg-white rounded-md" />
+                            <h2 class="text-white font-bold text-xl">DON OIL</h2>
+                        </div>
+                        <h2 class="mt-7 font-bold text-2xl text-white">STAFF PORTAL</h2>
+                        <p class="text-white text-sm pt-2">Petroleum • Energy • EV Solutions</p>
+
+                    </div>
+
+                    <div class="px-6 sm:px-13 pt-10">
+                        <div>
+                            <h2 class="text-3xl font-bold">Welcome back</h2>
+                            <p class="text-[#737582] text-sm font-light pt-3">Sign in with your staff account to
+                                continue</p>
+                        </div>
+
+                        <form class="pt-8">
+                            <label class="block font-bold">Work Email *</label>
+                            <input required type="email" placeholder="name@donoil.com"
+                                class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2 w-full rounded-2xl mt-3">
+                            <label class="block font-bold pt-5">Password *</label>
+                            <input required type="password" placeholder="Enter your password"
+                                class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2 w-full rounded-2xl mt-3">
+                            <div>
+                                <div class="flex gap-3 pt-3 items-center justify-between">
+                                    <div>
+                                        <input type="checkbox"
+                                            class=" h-5 w-5 cursor-pointer appearance-none transition-all rounded shadow-sm border border-slate-200 checked:bg-[#800020] checked:border-slate-800">
+                                        <label class="text-[#737582]">Remember Me</label>
+                                    </div>
+
+
+                                    <div>
+                                        <button type="button" id="password"
+                                            class="text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a]">Forgot
+                                            Password?</button>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <button
+                                class="sign-in mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a] hover:bg-[#a8002a]">
+                                <span class="font-bold text-white">Sign in</span>
+                            </button>
+                        </form>
+
+                        <div class="pt-5">
+                            <p class="text-sm text-[#737582]">New to the Staff Portal? <button id="request"
+                                    class="text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a00129]">Request an account</button></p>
+                        </div>
+
+                        <p class="mt-5 text-sm text-center text-[#737582] border-t font-mono border-slate-300 ">
+                            Authorized DON OIL personnel only</p>
+                    </div>
+
+                </div>
+
+                <!-- hidden -->
+                <!-- registration dashboard -->
+                <div id="registration" class="hidden w-full sm:w-auto border border-slate-300 rounded-3xl pb-8 shadow-2xl">
+
+                    <div class="bg-[#67001a] rounded-t-3xl px-6 sm:px-10 pt-10 pb-5">
+
+                        <div class="flex items-center gap-3">
+                            <img src="../src/Images/don oil logo.png" class="w-10 h-11 p-1 bg-white rounded-md" />
+                            <h2 class="text-white font-bold text-xl">DON OIL</h2>
+                        </div>
+                        <h2 class="mt-7 font-bold text-2xl text-white">Create staff account</h2>
+                        <p class="text-white text-sm pt-2">Submit your details for administrator approval.</p>
+
+                    </div>
+
+                    <div class="px-5 sm:px-8 pt-10">
+                        <div>
+                            <h2 class="text-3xl font-bold">Join the team</h2>
+                            <p class="text-[#737582] text-sm font-light pt-3">Use our company details to request portal
+                                access</p>
+                        </div>
+
+                        <form id="registerform" class="pt-8">
+                            <!-- first name and id -->
+                            <div class="flex flex-col sm:flex-row gap-5 sm:gap-8 sm:items-center">
+                                <div>
+                                    <label class="block font-bold text-sm">Full Name *</label>
+                                    <input required placeholder="Your full name"
+                                        class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                                </div>
+
+                                <div>
+                                    <label class="block font-bold text-sm">Staff ID *</label>
+                                    <input required placeholder="e.g DON-1025"
+                                        class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                                </div>
+                            </div>
+                            <!-- email -->
+                            <label class="block font-bold text-sm mt-5">Work email *</label>
+                            <input required placeholder="name@donoil.com"
+                                class="focus:outline-none focus:border focus:border-[#800020] w-full border border-slate-300 p-2  rounded-2xl mt-3">
+
+                                <!-- upload passport -->
+                                 <div class=" pt-5">
+                <p class="font-bold text-sm">Upload your passport *</p>
+                <input required id="passport" type="file" accept=".pdf, .jpg, .png, .docx" class="file:text-[#f7f7f7] file:py-2 file:px-4 file:border-0 file:rounded-xl file:bg-[#800020] file:cursor-pointer hover:file:bg-[#a8002a] w-full pt-2 ">
+                <p id="passport-message" class="font-mono hidden">file size should not execeed 5mb</p>
+            </div>
+
+                            <!-- department and number -->
+                            <div class="flex flex-col sm:flex-row gap-5 sm:items-center mt-5">
+                                <div>
+                                    <label for="deparment" class="block font-bold pt-3 pb-3 text-sm">DEPARTMENT
+                                        *</label>
+                                    <select required id="deparment" name="select a department..."
+                                        class="focus:outline-none focus:ring focus:ring-[#800020]/20 transition-shadow duration-300 border border-slate-300 rounded-2xl p-2 focus:border-[#800020] w-full">
+                                        <option value="">Select a department...</option>
+                                        <option value="general">General Enquiry</option>
+                                        <option value="investor">
+                                            Investor Relations / Financials
+                                        </option>
+                                        <option value="petroleum">Petroleum Products</option>
+                                        <option value="retail">Retail Stations</option>
+                                        <option value="ev">EV Solutions</option>
+                                        <option value="careers">Careers & Recruitment</option>
+                                        <option value="media">Media & Public Relations</option>
+                                        <option value="complaints">Complaints & Feedback</option>
+                                    </select>
+                                </div>
+
+
+                                <div>
+                                    <label class="block font-bold text-sm">Phone number *</label>
+                                    <input required placeholder="e.g DON-1025"
+                                        class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                                </div>
+                            </div>
+
+                            <!-- create password and comfirm password -->
+
+                            <div class="flex flex-col sm:flex-row gap-5 sm:gap-9 sm:items-center mt-5">
+                                <div>
+                                    <label class="block font-bold text-sm">Create password *</label>
+                                    <input required placeholder="At least 8 characters"
+                                        class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                                </div>
+
+                                <div>
+                                    <label class="block font-bold text-sm">Comfirm password *</label>
+                                    <input required placeholder="Re-enter password"
+                                        class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                                </div>
+                            </div>
+
+                            <button id="registration-request"
+                                class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a] hover:bg-[#a8002a]">
+                                <span id="request-text" class="font-bold text-white">Request Staff account</span>
+                            </button>
+                        </form>
+
+                        <div class="pt-5 text-center">
+                            <p class="text-sm text-[#737582]">Already registered? <button
+                                    class="sign-in text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a]">Sign in</button></p>
+                        </div>
+
+                        <p class="mt-5 text-sm text-center text-[#737582] border-t font-mono border-slate-300 ">Account
+                            access is granted after staff verification</p>
+                    </div>
+
+                </div>
+
+
+                <!-- pending message -->
+
+                <div id="pending" class="hidden w-full sm:w-auto border border-slate-300 rounded-3xl pb-8 shadow-2xl">
+
+                    <div class="bg-[#67001a] rounded-t-3xl px-6 sm:px-10 pt-10 pb-5">
+
+                        <div class="flex items-center gap-3">
+                            <img src="../src/Images/don oil logo.png" class="w-10 h-11 p-1 bg-white rounded-md" />
+                            <h2 class="text-white font-bold text-xl">DON OIL</h2>
+                        </div>
+                        <h2 class="mt-7 font-bold text-2xl text-white">Account creation in progress...</h2>
+                        <p class="text-white text-sm pt-2">Make sure all information are correct for swift approval.</p>
+
+                    </div>
+
+                    <div class=" text-center py-16 px-4">
+                        <i class="bi bi-patch-exclamation text-6xl text-red-900"></i>
+                        <h3 class="font-bold text-2xl text-red-900 pt-4">
+                            Pending Approval..
+                        </h3>
+                        <p class="font-light">
+                            please be patient while the admin approve your request
+                        </p>
+                    </div>
+
+                    <div class="pt-5 text-center">
+                        <p class="text-sm text-[#737582]">Already registered? <button
+                                class="sign-in text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a]">Sign in</button></p>
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- forget password -->
+                <div id="forgetpassword" class="hidden w-full sm:w-auto border border-slate-300 rounded-3xl pb-8 shadow-2xl">
+
+                    <div class="bg-[#67001a] rounded-t-3xl px-6 sm:px-10 pt-10 pb-5">
+
+                        <div class="flex items-center gap-3">
+                            <img src="../src/Images/don oil logo.png" class="w-10 h-11 p-1 bg-white rounded-md" />
+                            <h2 class="text-white font-bold text-xl">DON OIL</h2>
+                        </div>
+                        <h2 class="mt-7 font-bold text-2xl text-white">STAFF PORTAL</h2>
+                        <p class="text-white text-sm pt-2">Recovery Password.</p>
+
+                    </div>
+
+                    <div class=" py-16 px-6 sm:px-10">
+
+                        <label class="block font-bold text-sm mt-5">Work email *</label>
+                        <input placeholder="name@donoil.com"
+                            class="focus:outline-none focus:border focus:border-[#800020] w-full border border-slate-300 p-2  rounded-2xl mt-3">
+
+                        <button id="reset-pass"
+                            class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a] hover:bg-[#a8002a]">
+                            <span id="reset-text" class="font-bold text-white">Reset Password</span>
+                        </button>
+
+                    </div>
+
+                    <div class="pt-5 text-center">
+                        <p class="text-sm text-[#737582]">Already registered? <button
+                                class="sign-in text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a]">Sign in</button></p>
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- email code -->
+
+                <div id="email-code" class="hidden w-full sm:w-auto border border-slate-300 rounded-3xl pb-8 shadow-2xl">
+
+                    <div class="bg-[#67001a] rounded-t-3xl px-6 sm:px-10 pt-10 pb-5">
+
+                        <div class="flex items-center gap-3">
+                            <img src="../src/Images/don oil logo.png" class="w-10 h-11 p-1 bg-white rounded-md" />
+                            <h2 class="text-white font-bold text-xl">DON OIL</h2>
+                        </div>
+                        <h2 class="mt-7 font-bold text-2xl text-white">STAFF PORTAL</h2>
+                        <p class="text-white text-sm pt-2">Recovery Password.</p>
+
+                    </div>
+
+                    <div class=" py-16 px-6 sm:px-10">
+
+                        <p class="font-light text-[#737582] text-center">
+                            we have sent a comfimation code to your email
+                        </p>
+                        <p class="font-light text-[#737582] text-center">Incorrect Email?<button id="edit-email"
+                                class="text-[#800020] font-semibold cursor-pointer">click Here..</button></p>
+
+                        <div class="flex items-center justify-center gap-2 font-bold mt-3">
+                            <input maxlength="1"
+                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input
+                                maxlength="1"
+                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input
+                                maxlength="1"
+                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">-<input
+                                maxlength="1"
+                                class="focus:outline-none border-2 border-[#800020] w-10 h-15 rounded-2xl text-center">
+                        </div>
+
+                        <button id="new-password"
+                            class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a] hover:bg-[#a8002a]">
+                            <span id="new-pass-text" class="font-bold text-white">verify</span>
+                        </button>
+
+                    </div>
+
+                    <div class="pt-5 text-center">
+                        <p class="text-sm text-[#737582]">Already registered? <button
+                                class=" sign-in text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a]">Sign in</button></p>
+                    </div>
+
+
+                </div>
+
+                <!-- reset password -->
+                <div id="resetpassword" class="hidden w-full sm:w-auto border border-slate-300 rounded-3xl pb-8 shadow-2xl">
+
+                    <div class="bg-[#67001a] rounded-t-3xl px-6 sm:px-10 pt-10 pb-5">
+
+                        <div class="flex items-center gap-3">
+                            <img src="../src/Images/don oil logo.png" class="w-10 h-11 p-1 bg-white rounded-md" />
+                            <h2 class="text-white font-bold text-xl">DON OIL</h2>
+                        </div>
+                        <h2 class="mt-7 font-bold text-2xl text-white">STAFF PORTAL</h2>
+                        <p class="text-white text-sm pt-2">Recovery Password.</p>
+
+                    </div>
+
+                    <div class=" py-16 px-6 sm:px-10">
+
+                        <div class="gap-9 items-center mt-5">
+                            <div>
+                                <label class="block font-bold text-sm">Create password *</label>
+                                <input placeholder="At least 8 characters"
+                                    class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                            </div>
+
+                            <div>
+                                <label class="block font-bold text-sm mt-3">Comfirm password *</label>
+                                <input placeholder="Re-enter password"
+                                    class="focus:outline-none focus:border focus:border-[#800020] border border-slate-300 p-2  rounded-2xl mt-3 w-full sm:w-auto">
+                            </div>
+                        </div>
+
+                        <button id="create-password"
+                            class="mt-4 justify-center w-full bg-[#800020] p-2 rounded-2xl cursor-pointer">
+                            <span id="create-pass-text" class="font-bold text-white">Create New Password</span>
+                        </button>
+
+                    </div>
+
+                    <div class="pt-5 text-center">
+                        <p class="text-sm text-[#737582]">Already registered? <button type="button"
+                                class="sign-in text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a]">Sign in</button></p>
+                    </div>
+
+
+                </div>
+
+                <!-- reset message -->
+                <div id="resetmessage" class="hidden w-full sm:w-auto border border-slate-300 rounded-3xl pb-8 shadow-2xl">
+
+                    <div class="bg-[#67001a] rounded-t-3xl px-6 sm:px-10 pt-10 pb-5">
+
+                        <div class="flex items-center gap-3">
+                            <img src="../src/Images/don oil logo.png" class="w-10 h-11 p-1 bg-white rounded-md" />
+                            <h2 class="text-white font-bold text-xl">DON OIL</h2>
+                        </div>
+                        <h2 class="mt-7 font-bold text-2xl text-white">STAFF PORTAL</h2>
+                        <p class="text-white text-sm pt-2">Recovery Password.</p>
+
+                    </div>
+
+                    <div class=" py-16 px-6 sm:px-10">
+
+                        <div class="text-center py-16">
+                            <i class="bi bi-check-circle text-6xl text-green-900"></i>
+                            <h3 class="font-bold text-2xl text-green-900 pt-4">
+                                Password Reset Complete..
+                            </h3>
+                            <p class="font-light">
+                                click the sign in button below to login your dashboard
+                            </p>
+
+                        </div>
+
+
+
+                    </div>
+
+                    <div class="pt-5 text-center">
+                        <p class="text-sm text-[#737582]">Already registered? <button type="button"
+                                class="sign-in text-[#800020] font-bold cursor-pointer transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#a8002a]">Sign in</button></p>
+                    </div>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+        </div>
+    </section>
+
+
+
+
+
+
+    <script>
+
+        const dashboard = document.querySelector('#dashboard')
+        const password = document.querySelector('#password')
+        const request = document.querySelector('#request')
+        const registration = document.querySelector('#registration')
+        const registerform = document.querySelector('#registerform')
+        const registrationrequest = document.querySelector('#registration-request')
+        const requesttext = document.querySelector('#request-text')
+        const signin = document.querySelectorAll('.sign-in')
+        const pending = document.querySelector('#pending')
+        const forgetpassword = document.querySelector('#forgetpassword')
+        const resettext = document.querySelector('#reset-text')
+        const resetpass = document.querySelector('#reset-pass')
+        const emailcode = document.querySelector('#email-code')
+        const newpassword = document.querySelector('#new-password')
+        const newpasstext = document.querySelector('#new-pass-text')
+        const resetpassword = document.querySelector('#resetpassword')
+        const createpassword = document.querySelector('#create-password')
+        const createpasstext = document.querySelector('#create-pass-text')
+        const resetmessage = document.querySelector('#resetmessage')
+        const editemail = document.querySelector('#edit-email')
+        const passport = document.querySelector('#passport')
+        const passportmessage = document.querySelector('#passport-message')
+
+        //function for account registration form pop up
+
+        function Requestregistration() {
+            registration.classList.remove('hidden')
+            dashboard.classList.add('hidden')
+
+        }
+
+        // function to creating message an account pop
+        function RequestStaffaccount(event) {
+            event.preventDefault()
+            requesttext.textContent = 'Requesting...'
+            registrationrequest.disabled = true
+            registrationrequest.classList.add('cursor-not-allowed')
+            setTimeout(Pendingmessage, 1500)
+        }
+
+        //function for pending message
+        function Pendingmessage() {
+            pending.classList.remove('hidden')
+            registration.classList.add('hidden')
+        }
+
+        //function for sign in
+        function Signin() {
+            registration.classList.add('hidden')
+            pending.classList.add('hidden')
+            forgetpassword.classList.add('hidden')
+            emailcode.classList.add('hidden')
+            resetpassword.classList.add('hidden')
+            resetmessage.classList.add('hidden')
+            dashboard.classList.remove('hidden')
+
+            requesttext.textContent = 'Request Staff account'
+            registrationrequest.disabled = false
+            registrationrequest.classList.remove('cursor-not-allowed')
+            
+            resetpass.disabled = false
+            newpasstext.textContent = 'verify'
+            newpassword.disabled = false
+        }
+
+        //function for forget password
+        function Reset() {
+            forgetpassword.classList.remove('hidden')
+            dashboard.classList.add('hidden')
+        
+            resetpass.disabled = false
+            newpasstext.textContent = 'verify'
+            newpassword.disabled = false
+
+        }
+
+        //function for email input
+        function Resetpass(event) {
+            event.preventDefault()
+            resettext.textContent = 'Requesting Code...'
+            resetpass.disabled = true
+            setTimeout(Email, 1500)
+        }
+
+        //function for email otp
+        function Email() {
+            emailcode.classList.remove('hidden')
+            forgetpassword.classList.add('hidden')
+        }
+
+        //function for email correction
+        function Editemail() {
+            forgetpassword.classList.remove('hidden')
+            emailcode.classList.add('hidden')
+            resettext.textContent = 'Rest Password'
+            resetpass.disabled = false
+            
+            resetpass.disabled = false
+            newpasstext.textContent = 'verify'
+            newpassword.disabled = false
+        }
+
+        //function for verify text to change to verifying
+        function verify() {
+            newpasstext.textContent = 'verifying...'
+            newpassword.disabled = true
+            setTimeout(passwordfill, 1500)  
+        }
+
+        //function for change password flll
+        function passwordfill(){
+            resetpassword.classList.remove('hidden')
+            emailcode.classList.add('hidden')
+            
+            resetpass.disabled = false
+            newpasstext.textContent = 'verify'
+            newpassword.disabled = false
+        }
+
+        //funtion for create new password to please wait
+        function pleasewait(){
+            createpasstext.textContent = 'please wait'
+            createpassword.disabled = true
+            setTimeout(Resetmessage, 1500)
+        }
+
+        //function for reset message
+        function Resetmessage() {
+            resetmessage.classList.remove('hidden')
+            resetpassword.classList.add('hidden')
+            
+            resetpass.disabled = false
+            newpasstext.textContent = 'verify'
+            newpassword.disabled = false
+        }
+
+        //function for passport
+        const maxsize = 5 * 1024 * 1024
+        function checkpassport() {
+            if (passport.files.length === 0) {
+                return
+            }
+            
+            const file = passport.files[0]
+
+            if (file.size > maxsize) {
+                passportmessage.classList.remove('hidden')
+                passport.value = ''
+            } else {
+                passportmessage.classList.add('hidden')
+            }
+        }
+        passport.addEventListener('change', checkpassport)
+
+
+
+        request.addEventListener('click', Requestregistration)
+        registerform.addEventListener('submit', RequestStaffaccount)
+        password.addEventListener('click', Reset)
+        resetpass.addEventListener('click', Resetpass)
+        editemail.addEventListener('click', Editemail)
+        newpassword.addEventListener('click', verify)
+        newpassword.addEventListener('click', pleasewait)
+
+        //to run multiple ids at once
+        signin.forEach(function (button) {
+            button.addEventListener('click', Signin)
+        }
+        )
+
+    </script>
+</body>
+
+</html>

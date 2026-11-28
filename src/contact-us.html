@@ -1,0 +1,629 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image" href="../src/Images/don oil logo.png" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+
+    <title>
+        Contact Us - Don Oil - Petroleum, Energy & Electric Vehicle Solutions
+    </title>
+</head>
+
+<body class="font-[Inter]">
+    <section id="navbar"
+        class="sticky top-0 z-50 bg-[#800020] px-4 max-2xl:max-h-screen max-2xl:overflow-y-auto transition-all duration-300">
+        <header class="mx-auto max-w-400 text-[#ffffff]">
+            <div class="pt-5 pb-5 items-center">
+                <nav class="flex flex-wrap 2xl:flex-nowrap justify-between items-center gap-2">
+                    <div class="text-[#ffffff] flex gap-3">
+                        <img class="w-11 h-13" src="../src/Images/Designer (1).png" />
+                        <div>
+                            <h1 class="font-bold text-3xl font-[Manrope]">DON OIL</h1>
+                            <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                        </div>
+                    </div>
+
+                    <!-- hamburger button (only shows on small screens) -->
+                    <button id="menu-btn" class="2xl:hidden text-4xl cursor-pointer">
+                        <i class="bi bi-list"></i>
+                    </button>
+
+                    <!-- menu: hidden on small screens until the button is clicked -->
+                    <div id="menu" class="hidden 2xl:contents w-full">
+                        <div class="items-center">
+                            <ul class="flex flex-col 2xl:flex-row gap-3 2xl:gap-5 justify-between 2xl:items-center font-medium pt-4 2xl:pt-0">
+                                <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                                <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                                <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                                <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                                <li>
+                                    <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                                </li>
+                                <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                                <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-4 2xl:mt-0">
+                            <i class="">Staffs Only...</i>
+                            <div class="flex flex-col 2xl:flex-row justify-between items-center gap-5 mt-2">
+                                <a class="w-full lg:w-auto text-center bg-[#f5f5f5] py-2 px-5 rounded-xl font-bold text-[#a00020] hover:bg-[#a00020] hover:text-[#f5f5f5]"
+                                    href="../src/staff-dashboard.html" target="_blank">Login</a>
+                                <a class="w-full lg:w-auto text-center bg-[#a00020] py-2 border px-4 rounded-xl font-bold text-[#f5f5f5] hover:bg-[#f5f5f5] hover:text-[#a00020]"
+                                    href="../src/staff-dashboard.html" target="_blank">Sign Up</a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+    </section>
+
+        <!-- hero section -->
+    <section>
+        <div class="relative">
+            <div
+                class="bg-[url('../src/Images/careers5.jpg')] inset-0 absolute bg-no-repeat bg-cover bg-center h-full lg:h-70 -z-10">
+            </div>
+            <div class="bg-[#800200]/40 bg-linear-to-r from-[hsl(344,85%,3%)]/99 to-90% inset-0 absolute h-full lg:h-70 -z-10">
+            </div>
+
+            <div class="mx-auto w-full xl:w-300 px-4 xl:px-0 pt-12 lg:pt-20 pb-5">
+                <h2 class="text-4xl lg:text-6xl font-bold text-white">
+                    Get in <span class="text-[#800020]">Touch</span>
+                </h2>
+                <p class="text-lg lg:text-2xl w-full lg:w-150 text-white pt-3">
+                    We're here to help. Reach our head office, business divisions,
+                    investor relations, or customer support teams directly.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- info section -->
+    <section class="bg-[#800020]">
+        <div class="mx-auto max-w-300 pb-5 grid grid-cols-1 md:grid-cols-2 xl:flex xl:justify-between">
+            <div class="flex items-center gap-4 w-full xl:w-80 p-6">
+                <div class="bg-[#440313] py-2.5 px-3 rounded-md text-white">
+                    <i class="bi bi-telephone"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#440313]">PHONE</h3>
+                    <p class="text-white font-bold">+234 8184 982 525</p>
+                </div>
+            </div>
+
+            <!-- <div class="border-r-2 h-50 mt-0 overflow-auto"></div> -->
+
+            <div class="flex items-center gap-4 p-6 w-full xl:w-80 xl:border-l-2 border-white/20">
+                <div class="bg-[#440313] py-2.5 px-3 rounded-md text-white">
+                    <i class="bi bi-envelope"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#440313]">Email</h3>
+                    <p class="text-white font-bold">info@donoil.com</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-6 w-full xl:w-80 xl:border-l-2 border-white/20">
+                <div class="bg-[#440313] py-2.5 px-3 rounded-md text-white">
+                    <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#440313]">HEAD OFFICE</h3>
+                    <p class="text-white font-bold">
+                        1 & 90 Yard Road, Ikeja, Lagos, Nigeria.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-6 w-full xl:w-80 xl:border-l-2 border-white/20">
+                <div class="bg-[#440313] py-2.5 px-3 rounded-md text-white">
+                    <i class="bi bi-clock"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#440313]">OFFICE HOURS</h3>
+                    <p class="text-white font-bold">Mon–Fri, 8:00am – 5:00pm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact -->
+    <section class="bg{#f7f7f7}">
+        <div class="max-w-300 mx-auto px-4 xl:px-0 pt-12 lg:pt-20 pb-10 flex flex-col lg:flex-row items-stretch lg:items-start gap-10"> <!-- items-start is added so the form card wont stretch to the same height as the right side boxes, this is to remove the extra space at the bottom of the form -->
+            <div class="lg:flex-1 border-slate-200 border p-6 lg:p-10 rounded-4xl shadow-2xl">
+                <h2 class="text-2xl font-bold">Send Us a Message</h2>
+                <p class="font-light w-full lg:w-120 pb-3">
+                    Fill in the form and a member of our team will get back to you
+                    within one business day.
+                </p>
+
+                <!-- contact form -->
+                <form id="contactform">
+                    <div class="grid grid-cols-1 gap-4">
+                        <div class="flex flex-col sm:flex-row gap-5">
+                            <div class="w-full">
+                                <label class="block font-bold pb-3">FIRST NAME *</label>
+                                <input required placeholder="e.g Emeka"
+                                    class="focus:outline-none focus:ring focus:ring-[#800020]/20 transition-shadow duration-300 border border-slate-900/30 rounded-lg px-4 py-3 focus:border-[#800020] w-full" />
+                            </div>
+                            <div class="w-full">
+                                <label class="block font-bold pb-3">LAST NAME *</label>
+                                <input required placeholder="e.g Obinna"
+                                    class="focus:outline-none focus:ring focus:ring-[#800020]/20 transition-shadow duration-300 border border-slate-900/30 rounded-lg px-4 py-3 focus:border-[#800020] w-full" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block font-bold pt-3 pb-3">EMAIL ADDRESS *</label>
+                        <input required placeholder="you@example.com"
+                            class="focus:outline-none focus:ring focus:ring-[#800020]/20 transition-shadow duration-300 border border-slate-900/30 rounded-lg px-4 py-3 focus:border-[#800020] w-full" />
+                    </div>
+
+                    <div>
+                        <label class="block font-bold pt-3 pb-3">PHONE NUMBER *</label>
+                        <input required placeholder="+234 818 498 2525"
+                            class="focus:outline-none focus:ring focus:ring-[#800020]/20 transition-shadow duration-300 border border-slate-900/30 rounded-lg px-4 py-3 focus:border-[#800020] w-full" />
+                    </div>
+
+                    <div>
+                        <label for="deparment" class="block font-bold pt-3 pb-3">DEPARTMENT / SUBJECT *</label>
+                        <select required id="deparment" name="select a department..."
+                            class="focus:outline-none focus:ring focus:ring-[#800020]/20 transition-shadow duration-300 border border-slate-900/30 rounded-lg px-4 py-3 focus:border-[#800020] w-full">
+                            <option value="">Select a department...</option>
+                            <option value="general">General Enquiry</option>
+                            <option value="investor">
+                                Investor Relations / Financials
+                            </option>
+                            <option value="petroleum">Petroleum Products</option>
+                            <option value="retail">Retail Stations</option>
+                            <option value="ev">EV Solutions</option>
+                            <option value="careers">Careers & Recruitment</option>
+                            <option value="media">Media & Public Relations</option>
+                            <option value="complaints">Complaints & Feedback</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block font-bold pt-3 pb-3">MESSAGE</label>
+                        <textarea required id="message" rows="5" placeholder="How can we help you today?"
+                            class="focus:outline-none focus:ring focus:ring-[#800020]/20 transition-shadow duration-300 border border-slate-900/30 rounded-lg px-4 py-3 focus:border-[#800020] w-full"></textarea>
+                    </div>
+
+                    <button id="send-btn" type="submit"
+                        class="w-full bg-[#800020] p-2 rounded-2xl text-white font-bold text-xl hover:bg-[#63041c] cursor-pointer mt-3 transition-transform ease-in-out duration-300 hover:-translate-y-2">
+                        <!-- span is added so i can turn send message to sending.... -->
+                        <span id="send-text">Send Message</span>
+                    </button>
+
+                    <p class="text-center font-light pt-3">
+                        By submitting this form you agree to our Privacy Policy. We will
+                        never share your details with third parties.
+                    </p>
+                </form>
+
+                <!-- pop up when the button is clicked -->
+
+                <div id="success" class="hidden text-center py-16">
+                    <i class="bi bi-check-circle text-6xl text-green-900"></i>
+                    <h3 class="font-bold text-2xl text-green-900 pt-4">
+                        Mesage Sent..
+                    </h3>
+                    <p class="font-light">
+                        Thank you for reaching out. A member of our team will respond
+                        within one business day.
+                    </p>
+                    <button id="again-btn" class="mt-6 text-[#800020] font-bold underline cursor-pointer">
+                        Send Us Another Message..
+                    </button>
+                </div>
+            </div>
+
+            <!-- second flex 1 information -->
+
+            <!-- head office box -->
+            <div class="lg:flex-1">
+                <div class="rounded-3xl border border-slate-200 shadow-2xl pb-10">
+                    <div class="flex gap-5 bg-[#800020] px-5 py-4 rounded-t-3xl text-white items-center">
+                        <div><i class="bi bi-display text-2xl"></i></div>
+                        <h3 class="font-bold">Head Office — Apapa, Lagos</h3>
+                    </div>
+
+                    <div class="flex gap-5 pt-5 items-center px-5 lg:px-10">
+                        <div>
+                            <i class="bi bi-geo-alt-fill bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">ADDRESS</h3>
+                            <p class="font-light">1 & 90 Yard Road, Ikeja, Lagos, Nigeria.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5 pt-5 items-center px-5 lg:px-10">
+                        <div><i class="bi bi-telephone bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">TELEPHONE</h3>
+                            <p class=" text-[#800020]">+234 8184 982 525</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5 pt-5 items-center px-5 lg:px-10">
+                        <div><i class="bi bi-envelope bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i></div>
+                        <div>
+                            <h3 class="font-bold">EMAIL</h3>
+                            <p class=" text-[#800020]">info@donoil.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5 pt-5 items-center px-5 lg:px-10">
+                        <div><i class="bi bi-clock bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i></div>
+                        <div>
+                            <h3 class="font-bold">HOURS</h3>
+                            <p class="font-light">
+                                Monday – Friday: 8:00am – 5:00pm
+
+                            </p>
+                            <p class="font-light">Saturday – Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- shareholder -->
+
+                <div class="rounded-3xl border border-slate-200 shadow-2xl pb-10 mt-10">
+                    <div class="flex gap-5 bg-[#800020] px-5 py-4 rounded-t-3xl text-white items-center">
+                        <div><i class="bi bi-people text-2xl"></i></div>
+                        <h3 class="font-bold">Shareholder & Investor Relations</h3>
+                    </div>
+
+                    <div class="flex gap-5 pt-5 items-center px-5 lg:px-10">
+                        <div><i class="bi bi-envelope bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i></div>
+                        <div>
+                            <h3 class="font-bold">IR EMAIL</h3>
+                            <p class=" text-[#800020]">info@donoil.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5 items-center px-5 lg:px-10">
+                        <div>
+                            <i class="bi bi-geo-alt-fill bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i>
+                        </div>
+                        <div class="mt-10">
+                            <h3 class="font-bold">REGISTRARS</h3>
+                            <p class="font-light">Merobate Registrars & Probate Service PLC</p>
+                            <p class="font-light">287 Herbert Macaulay Road, Yaba Left, Lagos</p>
+                            <p class="text-[#800020] break-all">registrars@merobatemng.com</p>
+                        </div>
+                    </div>
+
+                   
+                </div>
+
+                <!-- customer service box -->
+
+                <div class="rounded-3xl border border-slate-200 shadow-2xl pb-10 mt-10">
+                    <div class="flex gap-5 bg-[#800020] px-5 py-4 rounded-t-3xl text-white items-center">
+                        <div><i class="bi bi-telephone text-2xl"></i></div>
+                        <h3 class="font-bold">24 / 7 Customer & Emergency Line</h3>
+                    </div>
+
+                    <div class="flex gap-5 pt-5 items-center px-5 lg:px-10">
+                        <div><i class="bi bi-telephone bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Emergency / Helpdesk</h3>
+                            <p class=" text-[#800020]">+234 8184 982 525</p>
+                        </div>
+                    </div>
+
+
+                    <div class="flex gap-5  items-center px-5 lg:px-10">
+                        <div><i class="bi bi-clock bg-[#800020] w-11 h-11 px-3 py-3 rounded-xl text-white"></i></div>
+                        <div class="mt-10">
+                            <h3 class="font-bold">HSFQ Incident Reporting</h3>
+                            <p class="font-light ">
+                                All safety, environmental, or quality incidents should be reported immediately. Our HSEQ team operates round the clock.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- reach the right team section -->
+     <section class="bg-[#f7f7f7]">
+        <div class="max-w-300 mx-auto px-4 xl:px-0 pt-12 lg:pt-20 pb-10">
+            <div>
+                <h3 class="text-[#800020] font-bold">OUR DEPARTMENT</h3>
+                <p class="font-bold text-3xl lg:text-4xl">Reach the Right <span class="text-red-800">Team</span></p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-5 gap-5">
+
+                <!-- grid 1 -->
+              <div class="border-slate-200 border rounded-xl shadow-xl transition-transform ease-in-out duration-300 hover:-translate-y-2 cursor-pointer">
+
+                  <div class="border-t-5 rounded-xl border-red-800  p-7">
+                      <i class="bi bi-house bg-red-800 py-2 px-2 rounded-md text-white"></i>
+                      <h3 class="font-bold pt-5">Depot & Petroleum Products</h3>
+                      <p class="font-light text-gray-600 pt-3">Enquiries about petroleum product availability, depot operations, lifting orders, and supply logistics for our Apapa and regional depots.</p>
+                      <p class="text-red-800 pt-3">info@donoil.com</p>
+                    </div>
+                </div>
+
+                <!-- grid 2 -->
+                 <div class="border-slate-200 border rounded-xl shadow-xl transition-transform ease-in-out duration-300 hover:-translate-y-2 cursor-pointer">
+
+                  <div class="border-t-5 rounded-xl border-red-800  p-7">
+                      <i class="bi bi-geo-alt bg-red-800 py-2 px-2 rounded-md text-white"></i>
+                      <h3 class="font-bold pt-5">Retail Stations</h3>
+                      <p class="font-light text-gray-600 pt-3">Station-related complaints, fuel quality concerns, loyalty enquiries, or information about opening new NIPCO retail outlets across Nigeria.</p>
+                      <p class="text-red-800 pt-3">info@donoil.com</p>
+                    </div>
+                </div>
+
+                <!-- grid 3 -->
+                 <div class="border-slate-200 border rounded-xl shadow-xl transition-transform ease-in-out duration-300 hover:-translate-y-2 cursor-pointer">
+
+                  <div class="border-t-5 rounded-xl border-red-800  p-7">
+                      <i class="bi bi-fire bg-red-800 py-2 px-2 rounded-md text-white"></i>
+                      <h3 class="font-bold pt-5">LPG & Gas Division</h3>
+                      <p class="font-light text-gray-600 pt-3">LPG cylinder supply, cooking gas distribution partnerships, NIPCO LPG skid station enquiries, and gas safety concerns.</p>
+                      <p class="text-red-800 pt-3">info@donoil.com</p>
+                    </div>
+                </div>
+
+                <!-- grid 4 -->
+                 <div class="border-slate-200 border rounded-xl shadow-xl transition-transform ease-in-out duration-300 hover:-translate-y-2 cursor-pointer">
+
+                  <div class="border-t-5 rounded-xl border-red-800  p-7">
+                      <i class="bi bi-graph-up-arrow bg-red-800 py-2 px-2 rounded-md text-white"></i>
+                      <h3 class="font-bold pt-5">Investor Relations</h3>
+                      <p class="font-light text-gray-600 pt-3">Shareholder services, unclaimed dividends, AGM-related queries, analyst requests, and access to financial documents and filings.</p>
+                      <p class="text-red-800 pt-3">info@donoil.com</p>
+                    </div>
+                </div>
+
+                <!-- grid 5 -->
+                 <div class="border-slate-200 border rounded-xl shadow-xl transition-transform ease-in-out duration-300 hover:-translate-y-2 cursor-pointer">
+
+                  <div class="border-t-5 rounded-xl border-red-800  p-7">
+                      <i class="bi bi-person-fill bg-red-800 py-2 px-2 rounded-md text-white"></i>
+                      <h3 class="font-bold pt-5">Careers & HR</h3>
+                      <p class="font-light text-gray-600 pt-3 pb-4">Job applications, graduate trainee programme enquiries, internship requests, and general human resources questions.</p>
+
+                      <div class="flex group gap-1 transition-transform duration-300 ease-in-out hover:-translate-x-2">
+                          <a href="../src/career.html" class="text-[#800020] font-medium">View Open Roles </a>
+                          <div class="transition-transform duration-300 ease-in-out group-hover:translate-x-1"><i class="bi bi-arrow-right text-[#800020]"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid 6 -->
+
+                <div class="border-slate-200 border rounded-xl shadow-xl transition-transform ease-in-out duration-300 hover:-translate-y-2 cursor-pointer">
+
+                  <div class="border-t-5 rounded-xl border-red-800  p-7">
+                      <i class="bi bi-flag bg-red-800 py-2 px-2 rounded-md text-white"></i>
+                      <h3 class="font-bold pt-5">Media & Public Relations</h3>
+                      <p class="font-light text-gray-600 pt-3">Press enquiries, interview requests, media partnerships, CSR collaboration proposals, and corporate communications.</p>
+                      <p class="text-red-800 pt-3">info@donoil.com</p>
+                    </div>
+                </div>
+                    
+            </div>
+
+        </div>
+     </section>
+
+     <!-- follow don oil section -->
+      <section class="bg-slate-800">
+        <div  class="mx-auto max-w-300 px-4 xl:px-0 pb-10 pt-12 lg:pt-20">
+
+            <div class="text-[#f7f7f7] text-center">
+                <h2 class="font-bold text-3xl lg:text-4xl">
+                    Follow <span class="text-red-800">DON OIL</span> Online
+                </h2>
+                <p class="font-light w-full lg:w-150 mx-auto pt-3">Stay connected with our latest news, events, and community initiatives across our social media channels.</p>
+            </div>
+
+            <div class="flex flex-wrap gap-4 lg:gap-10 justify-center pt-4 ">
+                <div class=" p-2 rounded-md bg-white/60 hover:bg-[#800020] hover:text-white">
+                    <i class="bi bi-twitter"></i> 
+                    <a href="#">X/Twitter</a>
+                </div>
+                <div class=" p-2 rounded-md bg-white/60 hover:bg-[#800020] hover:text-white">
+                    <i class="bi bi-facebook"></i>
+                    <a href="#">Facebook</a>
+                </div>
+                <div class=" p-2 rounded-md bg-white/60 hover:bg-[#800020] hover:text-white">
+                    <i class="bi bi-instagram"></i>
+                    <a href="#">Instagram</a>
+                </div>
+
+                <div class=" p-2 rounded-md bg-white/60 hover:bg-[#800020] hover:text-white">
+                    <i class="bi bi-youtube"></i>
+                    <a href="#">Youtube</a>
+                </div>
+            </div>
+
+
+        </div>
+      </section>
+
+    <!-- footer -->
+    <footer class="bg-[#800020] px-4 h-auto lg:h-150 pb-10 lg:pb-0">
+        <section class="mx-auto max-w-400 text-white pt-12 lg:pt-20">
+            <div class="flex flex-col lg:flex-row justify-center-safe gap-10 xl:gap-20 2xl:gap-50">
+                <div class="">
+                    <h1 class="font-bold text-4xl lg:text-5xl font-[Manrope]">
+                        DON OIL
+                    </h1>
+                    <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                </div>
+
+                <div class="leading-9 w-full lg:w-100">
+                    <p>
+                        Committed to meeting the needs of all stakeholders in Nigeria's
+                        down-stream oil & gas Sector - providing quality, safety, and
+                        dignity.
+                    </p>
+                    <div>
+                        <i class="bi bi-telephone-fill"></i>
+                        +23484982525
+                    </div>
+
+                    <div>
+                        <i class="bi bi-envelope-fill"></i>
+                        info@donoil.com
+                    </div>
+
+                    <div>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        1 & 90 Yard Road, Ikeja, Lagos, Nigeria.
+                    </div>
+
+                    <div class="flex gap-5 items-center text-center mt-5">
+                        <a href=""><i
+                                class="bi bi-twitter-x bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-facebook bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-instagram bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-youtube bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                    </div>
+                </div>
+
+                <div class="items-center leading-8 ">
+                <h3 class="text-2xl font-bold">QUICK LINKS:</h3>
+                        <ul class="gap-5 justify-between items-center font-medium">
+                            <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                            <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                            <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                            <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                            <li>
+                                <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                            </li>
+                            <li>
+                                <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                            </li>
+                            <li>
+                                <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                            </li>
+                            <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                            <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                        </ul>
+                    </div>
+            </div>
+
+            <div class="border-t-2 mt-10 lg:mt-20 border-gray-950"></div>
+            <div class="flex flex-col lg:flex-row gap-2 lg:gap-0 justify-between mt-3 text-base lg:text-xl">
+                <p>© 2026 DON OIL. All Rights Reserved.</p>
+                <div class="flex justify-between gap-5">
+                    <a href="" class="hover:text-[#cf9c9c]">Privacy Policy</a>
+                    <a href="" class="hover:text-[#cf9c9c]">Terms & Conditions</a>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector("#menu-btn");
+        const menu = document.querySelector("#menu");
+
+
+        //function for menu icon
+        function toggleMenu() {
+            menu.classList.toggle("hidden");
+        }
+
+        menuBtn.addEventListener("click", toggleMenu);
+
+        //the blur at the navbar above when scrolling
+        const navbar = document.querySelector("#navbar");
+
+        //function for blur nav bar at the top
+        function changeNavbar() {
+            if (window.scrollY > 20) {
+                navbar.classList.remove("bg-[#800020]");
+                navbar.classList.add(
+                    "bg-[#800020]/80",
+                    "backdrop-blur-md",
+                    "shadow-lg",
+                );
+            } else {
+                navbar.classList.add("bg-[#800020]");
+                navbar.classList.remove(
+                    "bg-[#800020]/80",
+                    "backdrop-blur-md",
+                    "shadow-lg",
+                );
+            }
+        }
+
+        window.addEventListener("scroll", changeNavbar);
+        changeNavbar();
+
+        // popup message for the form
+
+        const contactform = document.querySelector("#contactform");
+        const sendbtn = document.querySelector("#send-btn");
+        const sendtext = document.querySelector("#send-text");
+        const successmessage = document.querySelector("#success");
+        const sendagainbtn = document.querySelector("#again-btn");
+
+        // this function indicate that when the btn is click let 'sending text' replace 'send message text' in the btn in html
+
+        function submit(event) {
+            event.preventDefault();
+            sendtext.textContent = "Sending...";
+            sendbtn.disabled = true; //will be disabled only when the sent text is running to prevent multiple messages
+            sendbtn.classList.add("opacity-70", "cursor-not-allowed"); //this tailwind class will be show so the button wont be clicked more than once
+            setTimeout(showsuccess, 1500); //a timer is added so the success pop message can run in the next function below
+        }
+
+        // this function indicate the pop up when the timer runs out in function above, let the message show then the form should then hide
+        function showsuccess() {
+            contactform.classList.add("hidden");
+            successmessage.classList.remove("hidden");
+        }
+
+        // this function indicate that after a successfull message, visitors can still have the opportunity to fill out or send another message without refreshing the page itself
+
+        function showformagain() {
+            successmessage.classList.add("hidden");
+            contactform.classList.remove("hidden");
+            contactform.reset();
+            sendtext.textContent = "Send Message";
+            sendbtn.disabled = false; //will be enabled only when the form as been filled and ready to be sent
+            sendbtn.classList.remove("opacity-70", "cursor-not-allowed"); //this tailwind class will be hidden because the button is enabled
+        }
+
+        contactform.addEventListener("submit", submit);
+        sendagainbtn.addEventListener("click", showformagain);
+    </script>
+</body>
+
+</html>

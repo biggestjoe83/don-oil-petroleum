@@ -1,0 +1,653 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image" href="../src/Images/don oil logo.png" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <title>Don Oil - Petroleum, Energy & Electric Vehicle Solutions</title>
+</head>
+
+<body class="font-[Inter]">
+    <section id="navbar"
+        class="sticky top-0 z-50 bg-[#800020] px-4 max-2xl:max-h-screen max-2xl:overflow-y-auto transition-all duration-300">
+        <header class="mx-auto max-w-400 text-[#ffffff]">
+            <div class="pt-5 pb-5 items-center">
+                <nav class="flex flex-wrap 2xl:flex-nowrap justify-between items-center gap-2">
+                    <div class="text-[#ffffff] flex gap-3">
+                        <img class="w-11 h-13" src="../src/Images/Designer (1).png" />
+                        <div>
+                            <h1 class="font-bold text-3xl font-[Manrope]">DON OIL</h1>
+                            <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                        </div>
+                    </div>
+
+                    <!-- hamburger button (only shows on small screens) -->
+                    <button id="menu-btn" class="2xl:hidden text-4xl cursor-pointer">
+                        <i class="bi bi-list"></i>
+                    </button>
+
+                    <!-- menu: hidden on small screens until the button is clicked -->
+                    <div id="menu" class="hidden 2xl:contents w-full">
+                        <div class="items-center">
+                            <ul
+                                class="flex flex-col 2xl:flex-row gap-3 2xl:gap-5 justify-between 2xl:items-center font-medium pt-4 2xl:pt-0">
+                                <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                                <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                                <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                                <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                                <li>
+                                    <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                                </li>
+                                <li>
+                                    <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                                </li>
+                                <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                                <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-4 2xl:mt-0">
+                            <i class="">Staffs Only...</i>
+                            <div class="flex flex-col 2xl:flex-row justify-between items-center gap-5 mt-2">
+                                <a class="w-full lg:w-auto text-center bg-[#f5f5f5] py-2 px-5 rounded-xl font-bold text-[#a00020] hover:bg-[#a00020] hover:text-[#f5f5f5]"
+                                    href="../src/staff-dashboard.html" target="_blank">Login</a>
+                                <a class="w-full lg:w-auto text-center bg-[#a00020] py-2 border px-4 rounded-xl font-bold text-[#f5f5f5] hover:bg-[#f5f5f5] hover:text-[#a00020]"
+                                    href="../src/staff-dashboard.html" target="_blank">Sign Up</a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+    </section>
+
+    <!-- hero section -->
+
+    <section
+        class="relative bg-[url('../src/Images/home2.jpg')] bg-cover bg-no-repeat h-auto lg:h-150 bg-bottom text-white z-5 px-4 pb-10 lg:pb-0">
+        <div class="absolute inset-0 bg-black/60 -z-5"></div>
+
+        <div class="max-w-400 mx-auto text-white pt-15 flex flex-col lg:flex-row gap-10 lg:gap-0">
+
+            <div class="max-w-150 lg:flex-1">
+                <h3 class="font-bold text-xl lg:text-2xl">
+                    Powering Every Journey. Fueling Every Possibility
+                </h3>
+                <p class="mb-5">Powering Your World With Reliable Enery Solutions</p>
+                <p class="font-bold mb-5 text-xl lg:text-3xl">
+                    At DON OIL, we are committed to delivering dependable petroleum
+                    products and innovative energy solutions that keep individuals,
+                    businesses and industries moving forward.
+                </p>
+                <p class="font-bold mb-5 text-lg lg:text-2xl">
+                    From quality fuel distribution to modern electric vehicle charging
+                    solutions, we are building a more accessible and sustainable energy
+                    experience.
+                </p>
+
+                <div class="flex flex-wrap gap-4 lg:gap-10 items-center">
+                    <a href="../src/service.html"
+                        class="font-bold text-base lg:text-xl bg-[#800020] py-4 lg:py-5 px-5 rounded-2xl hover:bg-[#f5f5f5] hover:text-[#800020]">Explore
+                        Our Services</a>
+                    <a href="../src/contact-us.html"
+                        class="font-bold text-base lg:text-xl text-[#800020] bg-[#f5f5f5] py-4 lg:py-5 px-5 rounded-2xl hover:bg-[#800020] hover:text-[#f5f5f5]">Contact
+                        Our Team</a>
+                </div>
+            </div>
+
+            <div class="lg:flex-1 flex  justify-center">
+                <img src="../src/Images/home1.jpg"
+                    class="h-64 sm:h-80 lg:h-120 w-full max-w-150 lg:w-150 object-cover lg:object-fill rounded-4xl" />
+            </div>
+
+        </div>
+
+
+    </section>
+
+    <!-- company introduction -->
+    <section class="bg-[#f5f5f5] pb-16 lg:pb-30 px-4">
+        <div class="max-w-400 mx-auto pt-12 lg:pt-20 flex flex-col lg:flex-row gap-10 lg:gap-20">
+
+            <div class="lg:flex-1">
+                <img src="../src/Images/careers5.jpg" class="w-full lg:w-150 rounded-4xl shadow-3xl" />
+            </div>
+
+
+            <div class="lg:flex-1">
+
+                <h2 class="text-2xl lg:text-3xl font-medium">Energy That Moves You Forward</h2>
+                <p class=" text-base lg:text-xl mt-5 text-justify leading-8 lg:leading-10">
+                    At DON OIL, we believe reliable energy is the foundation of progress.
+                    Our commitment goes beyond supplying petroleum products; we strive to
+                    provide dependable energy solutions that support transportation,
+                    commerce, industrial development and everyday life.
+                </p>
+                <p class=" text-base lg:text-xl mt-5 text-justify leading-8 lg:leading-10">
+                    Through operational excellence, customer-focused services and
+                    continuous innovation, we aim to make energy more accessible, reliable
+                    and convenient.
+                </p>
+                <p class=" text-base lg:text-xl mt-5 text-justify leading-8 lg:leading-10">
+                    Whether you're an individual motorist, business owner or industrial
+                    customer, DON OIL is committed to serving your energy needs.
+                </p>
+            </div>
+
+
+
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="bg-gray-200 pt-12 lg:pt-20 px-4">
+        <div class="mx-auto max-w-400 flex flex-col lg:flex-row gap-10 lg:gap-30">
+            <div class="lg:flex-1">
+                <h3 class="text-[#800020] text-3xl lg:text-5xl font-bold">ABOUT DON OIL</h3>
+                <p class="italic">who we are...</p>
+                <p class="italic">Building Energy Solutions. Creating Lasting Value..</p>
+                <h1 class="text-2xl lg:text-4xl mt-5 font-bold w-full lg:w-150 mb-3 uppercase">Nigeria's Most Trusted
+                    <span class="text-[#800020]">Energy Company</span></h1>
+                <article class="text-justify font-medium leading-7">
+                    DON OIL is a forward-thinking energy company established with a commitment to delivering reliable
+                    petroleum products and modern energy solutions.
+                </article>
+                <article class="text-justify font-medium leading-7 mt-3">
+                    Our operations are centred around petroleum product supply, distribution, retail services and
+                    emerging electric vehicle infrastructure.
+                </article>
+
+                <article class="text-justify font-medium leading-7 mt-3">
+                    We understand the importance of dependable energy in today's economy. This drives our commitment to
+                    maintaining high operational standards, building lasting customer relationships and continuously
+                    improving the services we provide.
+                </article>
+
+                <div
+                    class="mt-3 border-l-5 border-l-[#800020] bg-[#f5f5f5] rounded-xl py-5 px-3 shadow-md mb-5 w-full lg:w-120">
+                    <h2 class="text-xl font-medium">Our Mission</h2>
+                    <p class="font-light">To provide dependable, accessible and quality energy solutions through
+                        efficient operations, responsible business practices and customer-focused service delivery.</p>
+                </div>
+
+                <div
+                    class="mt-3 border-l-5 border-l-[#800020] bg-[#f5f5f5] rounded-xl py-5 px-3 shadow-md mb-5 w-full lg:w-120">
+                    <h2 class="text-xl font-medium">Our Vision</h2>
+                    <p class="font-light">To become a trusted and innovative energy company, recognised for excellence
+                        in petroleum distribution and its contribution to the transition towards cleaner mobility.</p>
+                </div>
+
+
+
+            </div>
+
+            <div class="lg:flex-1">
+                <div
+                    class="mt-3 border-l-5 border-l-[#800020] bg-[#f5f5f5] rounded-xl py-5 px-3 shadow-md mb-5 w-full lg:w-200">
+                    <h2 class="text-xl font-medium">Our Core Value</h2>
+                    <ul class="leading-8 lg:leading-10">
+                        <li><strong>Integrity:</strong> We conduct our business with honesty, transparency and
+                            accountability.</li>
+                        <li><strong>Reliability:</strong> We are committed to providing dependable products and
+                            services.</li>
+                        <li><strong>Customer Satisfaction:</strong> Our customers remain at the centre of our decisions
+                            and operations.</li>
+                        <li><strong>Safety:</strong> We prioritise the safety of our employees, customers, facilities
+                            and surrounding communities.</li>
+                        <li><strong>innovation:</strong> We embrace technology and modern energy solutions to improve
+                            how we serve our customers.</li>
+                    </ul>
+
+                </div>
+                <div>
+
+                    <a href="../src/about.html"
+                        class="bg-[#800020] py-3 px-5 rounded-xl text-white hover:bg-[#f5f5f5] hover:text-[#800020]">More
+                        About Us</a>
+                    <img src="../src/Images/about2.jpg"
+                        class="w-full lg:w-150 h-60 lg:h-80 mt-10 rounded-3xl shadow-3xl mb-5" />
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Our Service -->
+
+    <section class="bg-gray-950 text-white pt-20 pb-10 px-4">
+        <div class="max-w-400 mx-auto">
+            <div class="text-center">
+                <p class="text-[#838383] font-bold">
+                    OUR SERVICES
+                </p>
+                <h2 class="text-2xl font-bold">Comprehensive <span class="text-[#800020]">Every Solution</span></h2>
+                <p class="text-[15px] text-[#838383] font-bold">DON OIL provides a range of petroleum and energy
+                    services designed to meet the needs of individuals, businesses and industrial customers.</p>
+            </div>
+
+            <!-- grids section -->
+            <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 w-full lg:w-200 gap-6 mx-auto">
+
+                <!-- grid 1 -->
+                <div class="group relative h-70 rounded-2xl overflow-hidden cursor-pointer">
+
+                    <div
+                        class="bg-[url('../src/Images/services1.jpg')] inset-0 h-80 bg-cover bg-right absolute rounded-4xl transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                        <div class="bg-linear-to-t from-black to-black/30 inset-0 absolute "></div>
+                    </div>
+
+                    <div class="absolute inset-0 bg-linear-to-t from-[#800020] via-[#800020]/70 to-transparent
+                        opacity-0 transition-opacity duration-500 group-hover:opacity-60"></div>
+
+                    <div class="pt-38 relative text-[15px] p-4 text-[#838383] z-10">
+
+                        <h2 class="text-bold mb-3">Petroleum Supply & Distribution</h2>
+                        <p class="text-[10px] mb-2">We provide petroleum supply and distribution solutions designed to
+                            support businesses,
+                            commercial operators and individual customers.</p>
+                        <P class="text-[10px]">Our focus is on efficient product handling, dependable supply
+                            arrangements and timely
+                            delivery.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- grid 2 -->
+                <div class="group relative h-70 rounded-2xl overflow-hidden cursor-pointer">
+
+                    <div
+                        class="bg-[url('../src/Images/services2.jpg')]  inset-0 h-80 bg-cover bg-right absolute rounded-4xl transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                        <div class="bg-linear-to-t from-black to-black/30 inset-0 absolute "></div>
+                    </div>
+
+                    <div class="absolute inset-0 bg-linear-to-t from-[#800020] via-[#800020]/70 to-transparent
+                        opacity-0 transition-opacity duration-500 group-hover:opacity-60"></div>
+
+                    <div class="pt-38 relative text-[15px] p-4 text-[#838383] z-10">
+
+                        <h2 class="text-bold mb-3">Retail Fuel Services</h2>
+                        <p class="text-[10px] mb-2">
+
+                            Our retail fuel operations are designed to provide motorists with convenient access to
+                            essential petroleum products.</p>
+                        <P class="text-[10px]">We aim to deliver a professional refuelling experience supported by
+                            reliable service and quality standards.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- grid 3 -->
+                <div class="group relative h-70 rounded-2xl overflow-hidden cursor-pointer">
+
+                    <div
+                        class="bg-[url('../src/Images/services3.jpg')] inset-0 h-80 bg-cover bg-right absolute rounded-4xl transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                        <div class="bg-linear-to-t from-black to-black/30 inset-0 absolute "></div>
+                    </div>
+
+                    <div class="absolute inset-0 bg-linear-to-t from-[#800020] via-[#800020]/70 to-transparent
+                        opacity-0 transition-opacity duration-500 group-hover:opacity-60"></div>
+
+                    <div class="pt-38 relative text-[15px] p-4 text-[#838383] z-10">
+
+                        <h2 class="text-bold mb-3">Bulk Petroleum Supply</h2>
+                        <p class="text-[10px] mb-2">We provide bulk petroleum supply solutions for organisations,
+                            industrial facilities, commercial transportation operators and other large-scale consumers.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- grid 4 -->
+
+                <div class="group relative h-70 rounded-2xl overflow-hidden cursor-pointer">
+
+                    <div
+                        class="bg-[url('../src/Images/product2.jpg')] inset-0 h-80 bg-cover bg-right absolute rounded-4xl transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                        <div class="bg-linear-to-t from-black to-black/30 inset-0 absolute "></div>
+                    </div>
+
+                    <div class="absolute inset-0 bg-linear-to-t from-[#800020] via-[#800020]/70 to-transparent
+                        opacity-0 transition-opacity duration-500 group-hover:opacity-60"></div>
+
+                    <div class="pt-38 relative text-[15px] p-4 text-[#838383] z-10">
+
+                        <h2 class="text-bold mb-3">Lubricants & Automotive Products</h2>
+                        <p class="text-[10px] mb-2">We offer automotive lubricants and related petroleum products
+                            designed to support engine performance, equipment maintenance and operational efficiency.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- grid 5 -->
+                <div class="group relative h-70 rounded-2xl overflow-hidden cursor-pointer">
+
+                    <div
+                        class="bg-[url('../src/Images/ev1.jpg')] inset-0 h-80 bg-cover bg-right absolute rounded-4xl transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                        <div class="bg-linear-to-t from-black to-black/30 inset-0 absolute "></div>
+                    </div>
+
+                    <div class="absolute inset-0 bg-linear-to-t from-[#800020] via-[#800020]/70 to-transparent
+                        opacity-0 transition-opacity duration-500 group-hover:opacity-60"></div>
+
+                    <div class="pt-38 relative text-[15px] p-4 text-[#838383] z-10">
+
+                        <h2 class="text-bold mb-3">Electric Vehicle Charging</h2>
+                        <p class="text-[10px] mb-2">
+
+                            We are embracing the future of mobility through electric vehicle charging solutions designed
+                            to support the growing adoption of electric transportation.</p>
+
+                    </div>
+
+                </div>
+
+                <!-- grid 6 -->
+
+                <div class="group relative h-70 rounded-2xl overflow-hidden cursor-pointer">
+
+                    <div
+                        class="bg-[url('../src/Images/contact3.jpg')] inset-0 h-80 bg-cover bg-right absolute rounded-4xl transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                        <div class="bg-linear-to-t from-black to-black/30 inset-0 absolute "></div>
+                    </div>
+
+                    <div class="absolute inset-0 bg-linear-to-t from-[#800020] via-[#800020]/70 to-transparent
+                        opacity-0 transition-opacity duration-500 group-hover:opacity-60"></div>
+
+                    <div class="pt-38 relative text-[15px] p-4 text-[#838383] z-10">
+
+                        <h2 class="text-bold mb-3">Energy Solutions & Consultation</h2>
+                        <p class="text-[10px] mb-2">
+
+                            We aim to support customers and businesses with energy-related solutions that improve
+                            accessibility, efficiency and convenience.</p>
+                    </div>
+
+                </div>
+
+                <!-- end of grid -->
+            </div>
+
+            <div class="mx-auto text-center">
+                <button class="text-center mt-10 transition-transform duration-300 ease-in-out 
+                hover:-translate-y-2">
+                    <a href="../src/service.html"
+                        class="bg-[#800020] py-2 px-5 rounded-xl hover:bg-[#f5f5f5] hover:text-[#800020] font-medium">Learn
+                        More</a>
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- our locations -->
+    <section class="bg-[url('../src/Images/map.jpg')] bg-cover bg-right relative h-auto lg:h-50 pb-10 px-4">
+
+        <div class="bg-[#f8d3d3f5]/60 inset-0 absolute z-10"></div>
+
+        <div class=" max-w-400 mx-auto flex flex-col lg:flex-row items-center gap-4 lg:gap-10">
+            <div class="pt-6 lg:pt-10 z-10 relative lg:flex-1">
+                <h2 class="text-2xl lg:text-4xl font-bold w-full lg:w-100">Find Don Oil Station <span
+                        class="text-[#800020]">Near You</span></h2>
+                <p class="font-bold">With over 400 stations across Nigeria, our interactive map lets you find the
+                    nearest Don Oil branded station from wherever you are</p>
+            </div>
+
+            <div>
+                <button class="lg:flex-1 relative z-10 text-center transition-transform duration-300 ease-in-out 
+            hover:-translate-y-2">
+
+                    <a href="../src/location.html"
+                        class="bg-[#ffffff] py-3 px-5 rounded-xl font-bold hover:bg-[#800020] hover:text-white hover:shadow hover:shadow-[#800020]/50 "><i
+                            class="bi bi-geo-alt-fill"></i>Open Station Locations</a>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- lastest News -->
+    <section class="px-4">
+        <div class="max-w-400 mx-auto pt-12 lg:pt-20">
+            <div class="">
+                <p class="text-[#800020] font-bold">
+                    STAY INFORMED
+                </p>
+                <h1 class="text-3xl font-bold mb-10 border-b-2 border-[#800020]/30">
+                    DON OIL Lastest <span class="text-[#800020]">News</span>
+                </h1>
+            </div>
+
+            <!-- grids News -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-full xl:w-300 gap-6 lg:gap-10 mx-auto pb-10">
+
+                <!-- grid 1 -->
+
+                <div
+                    class="group border border-gray-300 rounded-2xl group cursor-pointer transition-transform duration-300 hover:scale-102 shadow hover:shadow-sm hover:shadow-[#800020]">
+                    <div class="rounded-t-2xl overflow-hidden">
+                        <img src="../src/Images/location2.jpg"
+                            class="object-cover w-full transition-transform duration-500 ease-in-out group-hover:scale-110">
+                    </div>
+
+                    <div class="p-5">
+                        <p class="py-1 px-2 bg-[#800020]/80 text-white rounded-3xl text-[15px] font-bold">DON OIL NEWS
+                        </p>
+                        <h3 class="font-bold mt-2 hover:text-[#800020]">DON OIL Nears N2 Trillion Turnover as Gas,
+                            Upstream Bets Accelerate</h3>
+                    </div>
+
+                    <div class="p-5 mt-5">
+                        <div class="flex gap-2">
+                            <i class="bi bi-calendar"></i>
+                            <h3 class="text-[#838383] gap-5">July 11, 2026</h3>
+                        </div>
+
+                        <div class="group pt-8 transition-transform ease-in-out duration-200 hover:-translate-y-1">
+
+                            <a href="../src/news.html"
+                                class="bg-[#800020] text-white py-3 px-5 rounded-xl font-bold hover:bg-[#f5f5f5] hover:text-[#800020] hover:shadow hover:shadow-[#800020]/50">Read
+                                More <i
+                                    class="bi bi-arrow-right inline-block transition-transform duration-200 group-hover:translate-x-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid 2 -->
+                <div
+                    class="group border border-gray-300 rounded-2xl group cursor-pointer transition-transform duration-300 hover:scale-102 shadow hover:shadow-sm hover:shadow-[#800020]">
+                    <div class="rounded-t-2xl overflow-hidden">
+                        <img src="../src/Images/about1.jpg"
+                            class="object-cover w-full h-62 transition-transform duration-500 ease-in-out group-hover:scale-110">
+                    </div>
+
+                    <div class="p-5">
+                        <p class="py-1 px-2 bg-[#800020]/80 text-white rounded-3xl text-[15px] font-bold">DON OIL NEWS
+                        </p>
+                        <h3 class="font-bold mt-2 hover:text-[#800020]">DON OIL Posts N1.98tn Turnover, Maintains
+                            Dividend as Shareholders Commend Performance</h3>
+                    </div>
+
+                    <div class="p-5">
+                        <div class="flex gap-2">
+                            <i class="bi bi-calendar"></i>
+                            <h3 class="text-[#838383] gap-5">July 10, 2026</h3>
+                        </div>
+
+                        <div class="group pt-8 transition-transform ease-in-out duration-200 hover:-translate-y-1">
+
+                            <a href="../src/news.html"
+                                class="bg-[#800020] text-white py-3 px-5 rounded-xl font-bold hover:bg-[#f5f5f5] hover:text-[#800020] hover:shadow hover:shadow-[#800020]/50">Read
+                                More <i
+                                    class="bi bi-arrow-right inline-block transition-transform duration-200 group-hover:translate-x-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- grid 3 -->
+                <div
+                    class="group border border-gray-300 rounded-2xl group cursor-pointer transition-transform duration-300 hover:scale-102 shadow hover:shadow-sm hover:shadow-[#800020]">
+                    <div class="rounded-t-2xl overflow-hidden">
+                        <img src="../src/Images/careers3.jpg"
+                            class="object-cover w-full transition-transform duration-500 ease-in-out group-hover:scale-110">
+                    </div>
+
+                    <div class="p-5">
+                        <p class="py-1 px-2 bg-[#800020]/80 text-white rounded-3xl text-[15px] font-bold">DON OIL NEWS
+                        </p>
+                        <h3 class="font-bold mt-2 hover:text-[#800020]">DON OIL Shareholders Eulogise Board, Management
+                            & Staff for Upward Dividend Payment</h3>
+                    </div>
+
+                    <div class="p-5">
+                        <div class="flex gap-2">
+                            <i class="bi bi-calendar"></i>
+                            <h3 class="text-[#838383] gap-5">July 28, 2026</h3>
+                        </div>
+
+                        <div class="group pt-8 transition-transform ease-in-out duration-200 hover:-translate-y-1">
+
+                            <a href="../src/news.html"
+                                class="bg-[#800020] text-white py-3 px-5 rounded-xl font-bold hover:bg-[#f5f5f5] hover:text-[#800020] hover:shadow hover:shadow-[#800020]/50">Read
+                                More <i
+                                    class="bi bi-arrow-right inline-block transition-transform duration-200 group-hover:translate-x-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-[#800020] px-4 h-auto lg:h-150 pb-10 lg:pb-0">
+        <section class="mx-auto max-w-400 text-white pt-12 lg:pt-20">
+            <div class="flex flex-col lg:flex-row justify-center-safe gap-10 xl:gap-20 2xl:gap-50">
+                <div class="">
+                    <h1 class="font-bold text-4xl lg:text-5xl font-[Manrope]">DON OIL</h1>
+                    <i class="text-[10px]">Petroleum, Energy & Electric Vechicle Solutions...</i>
+                </div>
+
+                <div class="leading-9 w-full lg:w-100">
+                    <p>Committed to meeting the needs of all stakeholders in Nigeria's down-stream oil & gas Sector -
+                        providing quality, safety, and dignity.</p>
+                    <div>
+                        <i class="bi bi-telephone-fill"></i>
+                        +23484982525
+                    </div>
+
+                    <div>
+                        <i class="bi bi-envelope-fill"></i>
+                        info@donoil.com
+                    </div>
+
+                    <div>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        1 & 90 Yard Road, Ikeja, Lagos, Nigeria.
+                    </div>
+
+                    <div class="flex gap-5 items-center text-center mt-5">
+                        <a href=""><i
+                                class="bi bi-twitter-x  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-facebook  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-instagram  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+                        <a href=""><i
+                                class="bi bi-youtube  bg-gray-950 rounded-full px-3 py-3 hover:bg-[#4b2e35] border border-gray-900"></i></a>
+
+                    </div>
+                </div>
+
+                <div class="items-center leading-8 ">
+                    <h3 class="text-2xl font-bold">QUICK LINKS:</h3>
+                    <ul class="gap-5 justify-between items-center font-medium">
+                        <li><a href="../src/home.html" class="hover:text-[#cf9c9c]">HOME</a></li>
+                        <li><a href="../src/about.html" class="hover:text-[#cf9c9c]">ABOUT US</a></li>
+                        <li><a href="../src/service.html" class="hover:text-[#cf9c9c]">OUR SERVICE</a></li>
+                        <li><a href="../src/product.html" class="hover:text-[#cf9c9c]">OUR PRODUCT</a></li>
+                        <li>
+                            <a href="../src/electric.html" class="hover:text-[#cf9c9c]">EV SOLUTIONS</a>
+                        </li>
+                        <li>
+                            <a href="../src/location.html" class="hover:text-[#cf9c9c]">OUR LOCATIONS</a>
+                        </li>
+                        <li>
+                            <a href="../src/news.html" class="hover:text-[#cf9c9c]">NEWS & UPDATES</a>
+                        </li>
+                        <li><a href="../src/career.html" class="hover:text-[#cf9c9c]">CAREERS</a></li>
+                        <li><a href="../src/contact-us.html" class="hover:text-[#cf9c9c]">CONTACT US</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="border-t-2 mt-10 lg:mt-20 border-gray-950 "></div>
+            <div class="flex flex-col lg:flex-row gap-2 lg:gap-0 justify-between mt-3 text-base lg:text-xl ">
+                <p> © 2026 DON OIL. All Rights Reserved.</p>
+                <div class="flex justify-between gap-5">
+                    <a href="" class="hover:text-[#cf9c9c]">Privacy Policy</a>
+                    <a href="" class="hover:text-[#cf9c9c]">Terms & Conditions</a>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector("#menu-btn");
+        const menu = document.querySelector("#menu");
+
+        function toggleMenu() {
+            menu.classList.toggle("hidden");
+        }
+
+        menuBtn.addEventListener("click", toggleMenu);
+
+        const navbar = document.querySelector("#navbar");
+
+        function changeNavbar() {
+            if (window.scrollY > 20) {
+                navbar.classList.remove("bg-[#800020]");
+                navbar.classList.add("bg-[#800020]/80", "backdrop-blur-md", "shadow-lg");
+            } else {
+                navbar.classList.add("bg-[#800020]");
+                navbar.classList.remove("bg-[#800020]/80", "backdrop-blur-md", "shadow-lg");
+            }
+        }
+
+        window.addEventListener("scroll", changeNavbar);
+        changeNavbar();
+    </script>
+</body>
+
+</html>
